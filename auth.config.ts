@@ -7,6 +7,8 @@ import GitHubProvider from "next-auth/providers/github";
 import { LoginSchema } from "@/schema";
 import { getUserEmail } from "@/data/user";
 
+
+
 export default {
   providers: [
     Credentials({
