@@ -20,6 +20,7 @@ export const {
     error: "/error",
   },
 
+  
   events: {
     async linkAccount({ user }) {
       if (!user) return;
