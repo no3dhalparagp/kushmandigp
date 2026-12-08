@@ -74,11 +74,11 @@ export const tendertermcon = [
 
 export const tenderForwardedTo = [
   "The S.D.O., Balurghat Sub Division",
-  "The B.D.O., Hili Dev. Block",
+  "The B.D.O., Kushmandi Dev. Block",
   "The DIO, NIC Balurghat, Dakshin Dinajpur",
   "The Librarian, Local rural library",
   "Sahaj Tathya Mitra Kendra, Local",
-  "Opposition Leader, No-3 Dhalpara G.P.",
+  "Opposition Leader, No-4 Kushmandi G.P.",
   "Office Notice Board",
   "Office Copy"
 ];
