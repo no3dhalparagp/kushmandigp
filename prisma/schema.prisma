@@ -4019,7 +4019,7 @@ model BirthVerificationReport {
   dateOfBirth         DateTime
   registrationNo      String
   dateOfRegistration  DateTime
-  placeOfRegistration String   @default("No. 3 Dhalpara Gram Panchayat")
+  placeOfRegistration String   @default("No. 3 Kushmandi Gram Panchayat")
   // Verification details
   verificationResult  String   @default("GENUINE") // GENUINE, NOT_GENUINE, NOT_AVAILABLE
   remarks             String?
@@ -4404,7 +4404,7 @@ model DigitalCertificateApplication {
   docChildAadhaarPublicId       String?
 
   // Section D: DECLARATION
-  declarationPlace      String   @default("Dhalpara")
+  declarationPlace      String   @default("Kushmandi")
   declarationDate       DateTime @default(now())
   applicantSignatureName String?
 
@@ -4448,7 +4448,7 @@ model InternalAuditReport {
   quarter               String   // e.g. "Q1", "Q2", "Q3", "Q4"
   
   // Auditee Profile
-  gpName                String   @default("Dhalpara Gram Panchayat")
+  gpName                String   @default("Kushmandi Gram Panchayat")
   blockAndDistrict      String   @default("Hilli, Dakshin Dinajpur")
   riskCategory          String   @default("Low")
   gpAddressAndPhone     String?
@@ -5068,7 +5068,7 @@ model BurialCremationCertificate {
   gpName                      String
   gpAddress                   String
   issueDate                   DateTime                     @default(now())
-  issuePlace                  String                       @default("Dhalpara")
+  issuePlace                  String                       @default("Kushmandi")
   issuingAuthorityName        String
   issuingAuthorityDesignation String                       @default("Pradhan / Authorized Officer")
   issuedById                  String?                      @db.ObjectId

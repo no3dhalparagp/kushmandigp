@@ -92,7 +92,7 @@ export const sendVerificationEmail = async (email: string, token: string) => {
   const confirmLinkAddress = `${ROOT_URL}/auth/new-verify?token=${token}`;
 
   await resend.emails.send({
-    from: "dhalparagp <noreply@dhalparagp.in>",
+    from: "Kushmandigp <noreply@Kushmandigp.in>",
     to: email,
     subject: "Confirm your email address",
     react: VerificationEmail({ confirmLink: confirmLinkAddress }),
@@ -111,7 +111,7 @@ export const sendResetPasswordEmail = async (email: string, token: string) => {
     const expirationTime = "1 hour";
 
     const emailData = {
-      from: "dhalparagp <noreply@dhalparagp.in>",
+      from: "Kushmandigp <noreply@Kushmandigp.in>",
       to: email,
       subject: "Password Reset Request",
       html: `
@@ -138,7 +138,7 @@ export const sendResetPasswordEmail = async (email: string, token: string) => {
 
 export const sendTwoFactorTokenEmail = async (email: string, token: string) => {
   await resend.emails.send({
-    from: "dhalparagp <noreply@dhalparagp.in>",
+    from: "Kushmandigp <noreply@Kushmandigp.in>",
     to: email,
     subject: "2FA Code",
     react: <AuthenticatedTemp validationCode={token} />,
@@ -153,7 +153,7 @@ export const sentAwardedNotification = async (
   biddername: string,
 ) => {
   await resend.emails.send({
-    from: "dhalparagp <noreply@dhalparagp.in>",
+    from: "Kushmandigp <noreply@Kushmandigp.in>",
     to: email,
     subject: "Work order Issued Confirmation",
     react: (
@@ -178,7 +178,7 @@ export const sentWorkOrderConfirmation = async (
   completionPeriod: string,
 ) => {
   await resend.emails.send({
-    from: "dhalparagp <noreply@dhalparagp.in>",
+    from: "Kushmandigp <noreply@Kushmandigp.in>",
     to: email,
     subject: "Work order Issued Confirmation",
     react: (
@@ -204,7 +204,7 @@ export const sentStartWorkNoticeEmail = async (
   completionDate: string,
 ) => {
   await resend.emails.send({
-    from: "dhalparagp <noreply@dhalparagp.in>",
+    from: "Kushmandigp <noreply@Kushmandigp.in>",
     to: email,
     subject: "Start Work Notice",
     react: (
@@ -232,7 +232,7 @@ export const sentWarishAssignNotification = async (
 
     console.log("Sending email with Resend...");
     const response = await resend.emails.send({
-      from: "dhalparagp <noreply@dhalparagp.in>",
+      from: "Kushmandigp <noreply@Kushmandigp.in>",
       to: email,
       subject: "Warish Assign Notification",
       react: (
@@ -269,7 +269,7 @@ export const sendLoginAttemptAlertEmail = async (
       : "Suspicious Login Attempt Detected";
 
     await resend.emails.send({
-      from: "dhalparagp <admin@dhalparagp.in>",
+      from: "Kushmandigp <admin@Kushmandigp.in>",
       to: email,
       subject: subject,
       react: LoginAttemptAlertEmail({

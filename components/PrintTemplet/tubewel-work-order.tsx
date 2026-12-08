@@ -41,7 +41,7 @@ export const TubewelWorkOrder = ({
         doc.setFont("helvetica", "bold");
         doc.setFontSize(22);
         doc.text(
-          gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat",
+          gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat",
           pageWidth / 2,
           18,
           { align: "center" }
@@ -52,7 +52,7 @@ export const TubewelWorkOrder = ({
         doc.setFontSize(10);
         doc.text(
           gpProfile?.gpaddress ||
-            "PO: Trimohini, Block: Hilli, District: Dakshin Dinajpur",
+          "PO: Trimohini, Block: Hilli, District: Dakshin Dinajpur",
           pageWidth / 2,
           24,
           { align: "center" }
@@ -266,7 +266,7 @@ export const TubewelWorkOrder = ({
         doc.setFontSize(10);
         doc.text("Pradhan", pageWidth - 40, pradhanY + 5, { align: "center" });
         doc.text(
-          gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat",
+          gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat",
           pageWidth - 40,
           pradhanY + 10,
           { align: "center" }
@@ -389,11 +389,10 @@ export const TubewelWorkOrder = ({
         isGenerating ||
         (workOrders || (workOrder ? [workOrder] : [])).length === 0
       }
-      className={`gap-2 ${
-        workOrders
+      className={`gap-2 ${workOrders
           ? "bg-orange-600 hover:bg-orange-700 text-white rounded-lg"
           : "bg-orange-600 hover:bg-orange-700 text-white"
-      }`}
+        }`}
     >
       {isGenerating ? (
         <Loader2 className="animate-spin h-4 w-4" />

@@ -69,7 +69,7 @@ export function PrintWorkOrderClient({
           {/* Header */}
           <div className="text-center border-b-4 border-orange-900 pb-4 mb-6">
             <h1 className="text-3xl font-extrabold text-orange-900">
-              {gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat"}
+              {gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat"}
             </h1>
             <p className="text-sm font-semibold mt-1">
               {gpProfile?.gpaddress ||

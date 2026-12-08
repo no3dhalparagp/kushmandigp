@@ -52,7 +52,7 @@ type FormValues = z.infer<typeof formSchema>;
 // Enhanced transform function with better error handling
 function transformExcelRow(row: any, index: number): any {
   const errors: string[] = [];
-  
+
   // Helper to get value with case-insensitive key matching
   const getValue = (key: string) => {
     const keys = Object.keys(row);
@@ -177,7 +177,7 @@ const downloadSampleTemplate = () => {
   const sampleData = [
     [
       '2026-27', 'Theme 3 - Child Friendly Village', 'ACT-001', 'Maintenance of Classroom & AWC',
-      'Repair of Anganwadi Centre AWC under Dhalpara Gram Panchayat', 'All', 'Maintenance of community system',
+      'Repair of Anganwadi Centre AWC under Kushmandi Gram Panchayat', 'All', 'Maintenance of community system',
       'Kismat Dapt', '700000', '30 days', '16th CFC', '700000',
       '0', '0', 'Untied', 'ZillaParishad', 'Infrastructure',
       'Renovation', 'Building', 'Kismat Dapt', 'SDG-4',
@@ -260,11 +260,11 @@ export default function ExcelUpload() {
         message = `✅ ${result.created} records uploaded successfully.`;
       } else {
         message = `📊 Upload complete: ${result.created} created, ${result.skipped} skipped`;
-        
+
         if (result.duplicates.length > 0) {
           details.push(`Duplicate activity codes: ${result.duplicates.join(', ')}`);
         }
-        
+
         if (result.errors.length > 0) {
           details.push(`Errors: ${result.errors.length} records failed`);
           result.errors.forEach(err => {
@@ -422,8 +422,8 @@ export default function ExcelUpload() {
                   uploadStatus.type === "success"
                     ? "bg-green-50 text-green-700 border border-green-200"
                     : uploadStatus.type === "error"
-                    ? "bg-red-50 text-red-700 border border-red-200"
-                    : "bg-blue-50 text-blue-700 border border-blue-200"
+                      ? "bg-red-50 text-red-700 border border-red-200"
+                      : "bg-blue-50 text-blue-700 border border-blue-200"
                 )}
               >
                 <div className="flex-1">
@@ -437,7 +437,7 @@ export default function ExcelUpload() {
                     )}
                     <span className="font-medium">{uploadStatus.message}</span>
                   </div>
-                  
+
                   {uploadStatus.details && uploadStatus.details.length > 0 && (
                     <div className="mt-2 pl-7 space-y-1">
                       {uploadStatus.details.map((detail, idx) => (

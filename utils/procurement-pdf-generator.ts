@@ -40,8 +40,8 @@ export async function generateNiqPdf(data: {
       nitDate: `Date: ${data.nitDate}`,
       title: "NOTICE INVITING QUOTATION",
       body: body,
-      qrCode: `https://dhalparagp.gov.in/verify/niq/${data.nitNo.replace(/\//g, '-')}`,
-      signature: "Pradhan / Executive Assistant\nNo. 3 Dhalpara Gram Panchayat"
+      qrCode: `https://Kushmandigp.gov.in/verify/niq/${data.nitNo.replace(/\//g, '-')}`,
+      signature: "Pradhan / Executive Assistant\nNo. 3 Kushmandi Gram Panchayat"
     }
   ];
 

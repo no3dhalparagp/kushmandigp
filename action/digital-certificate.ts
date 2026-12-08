@@ -180,7 +180,7 @@ export async function createDigitalCertificateApplication(
         docChildAadhaarUrl: validated.docChildAadhaarUrl || null,
         docChildAadhaarPublicId: validated.docChildAadhaarPublicId || null,
 
-        declarationPlace: validated.declarationPlace || "Dhalpara",
+        declarationPlace: validated.declarationPlace || "Kushmandi",
         declarationDate: validated.declarationDate || new Date(),
         applicantSignatureName: validated.applicantSignatureName || validated.applicantName,
         applicationReceivedOn: new Date(),

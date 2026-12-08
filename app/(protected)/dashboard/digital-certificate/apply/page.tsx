@@ -3,8 +3,8 @@ import DigitalCertificateForm from "@/components/digital-certificate/DigitalCert
 import { FileBadge2 } from "lucide-react";
 
 export const metadata = {
-  title: "Apply for Digital Birth & Death Certificate | Dhalpara GP",
-  description: "Official online application for issue of Digital Birth / Death Certificate in No. 3 Dhalpara Gram Panchayat.",
+  title: "Apply for Digital Birth & Death Certificate | Kushmandi GP",
+  description: "Official online application for issue of Digital Birth / Death Certificate in No. 3 Kushmandi Gram Panchayat.",
 };
 
 export default function DigitalCertificateApplyPage() {
@@ -20,7 +20,7 @@ export default function DigitalCertificateApplyPage() {
             </h1>
           </div>
           <p className="text-base font-medium text-foreground">
-            No. 3 Dhalpara Gram Panchayat, Block – Hili, Dakshin Dinajpur
+            No. 3 Kushmandi Gram Panchayat, Block – Hili, Dakshin Dinajpur
           </p>
           <p className="text-xs text-muted-foreground max-w-xl mx-auto">
             Submit your application for verification of records and issuance of official Digital Birth or Death Certificate. You will be able to print your official application form immediately.
@@ -37,7 +37,7 @@ export default function DigitalCertificateApplyPage() {
 
         {/* Footer info */}
         <footer className="text-center text-xs text-muted-foreground pt-4 space-y-1">
-          <p>Office of the Sub-Registrar of Births & Deaths &bull; No. 3 Dhalpara Gram Panchayat</p>
+          <p>Office of the Sub-Registrar of Births & Deaths &bull; No. 3 Kushmandi Gram Panchayat</p>
           <p>Ensure all registration details provided match your existing hospital or GP records for faster verification.</p>
         </footer>
       </div>

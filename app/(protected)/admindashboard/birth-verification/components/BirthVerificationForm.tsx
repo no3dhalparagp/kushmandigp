@@ -9,17 +9,17 @@ import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Form, FormControl, FormDescription, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { 
-  FileText, 
-  User, 
-  MapPin, 
-  Calendar, 
-  Info, 
-  Loader2, 
-  Check, 
-  Building2, 
-  Hash, 
-  Shield, 
+import {
+  FileText,
+  User,
+  MapPin,
+  Calendar,
+  Info,
+  Loader2,
+  Check,
+  Building2,
+  Hash,
+  Shield,
   BookOpen,
   ArrowLeft,
   ArrowRight,
@@ -75,8 +75,8 @@ const getSafeDateString = (date: any): string => {
 
 const getVillageFromAddress = (addressStr: string): string => {
   if (!addressStr) return "";
-  const found = villagenameOption.find(v => 
-    addressStr.toLowerCase().includes(v.value.toLowerCase()) || 
+  const found = villagenameOption.find(v =>
+    addressStr.toLowerCase().includes(v.value.toLowerCase()) ||
     addressStr.toLowerCase().includes(v.label.toLowerCase())
   );
   return found ? found.value : "";
@@ -103,7 +103,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
       dateOfBirth: initialData?.dateOfBirth ? new Date(initialData.dateOfBirth) : undefined,
       registrationNo: initialData?.registrationNo || "",
       dateOfRegistration: initialData?.dateOfRegistration ? new Date(initialData.dateOfRegistration) : undefined,
-      placeOfRegistration: initialData?.placeOfRegistration || "No. 3 Dhalpara Gram Panchayat",
+      placeOfRegistration: initialData?.placeOfRegistration || "No. 3 Kushmandi Gram Panchayat",
       verificationResult: initialData?.verificationResult || "GENUINE",
       remarks: initialData?.remarks || "",
     },
@@ -272,14 +272,14 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
           </div>
         </CardTitle>
       </CardHeader>
-      
+
       <CardContent className="p-6 md:p-10">
         {/* Stepper Progress Indicator */}
         <div className="mb-12 px-2 md:px-12 max-w-4xl mx-auto">
           <div className="flex items-center justify-between relative">
             {/* Background connecting lines */}
             <div className="absolute top-1/2 left-0 right-0 h-1.5 bg-slate-100 -translate-y-1/2 z-0 rounded-full" />
-            <div 
+            <div
               className="absolute top-1/2 left-0 h-1.5 bg-gradient-to-r from-orange-500 to-amber-500 -translate-y-1/2 z-0 rounded-full transition-all duration-700 ease-in-out shadow-sm"
               style={{ width: `${((step - 1) / 2) * 100}%` }}
             />
@@ -290,18 +290,16 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
               onClick={() => handleStepClick(1)}
               className="relative z-10 flex flex-col items-center focus:outline-none group"
             >
-              <div className={`w-12 h-12 rounded-full flex items-center justify-center border-[3px] transition-all duration-500 font-bold text-sm ${
-                step > 1 
+              <div className={`w-12 h-12 rounded-full flex items-center justify-center border-[3px] transition-all duration-500 font-bold text-sm ${step > 1
                   ? "bg-gradient-to-br from-orange-500 to-orange-600 border-transparent text-white shadow-lg shadow-orange-500/40"
-                  : step === 1 
+                  : step === 1
                     ? "bg-white border-orange-500 text-orange-600 ring-8 ring-orange-500/10 scale-110 shadow-sm"
                     : "bg-white border-slate-200 text-slate-400 group-hover:border-slate-300 group-hover:text-slate-600"
-              }`}>
+                }`}>
                 {step > 1 ? <Check className="h-5 w-5 stroke-[3]" /> : "1"}
               </div>
-              <span className={`text-[11px] md:text-sm font-bold mt-4 transition-colors whitespace-nowrap ${
-                step === 1 ? "text-orange-600" : "text-slate-500 font-semibold group-hover:text-slate-700"
-              }`}>
+              <span className={`text-[11px] md:text-sm font-bold mt-4 transition-colors whitespace-nowrap ${step === 1 ? "text-orange-600" : "text-slate-500 font-semibold group-hover:text-slate-700"
+                }`}>
                 Office & References
               </span>
             </button>
@@ -312,18 +310,16 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
               onClick={() => handleStepClick(2)}
               className="relative z-10 flex flex-col items-center focus:outline-none group"
             >
-              <div className={`w-12 h-12 rounded-full flex items-center justify-center border-[3px] transition-all duration-500 font-bold text-sm ${
-                step > 2 
+              <div className={`w-12 h-12 rounded-full flex items-center justify-center border-[3px] transition-all duration-500 font-bold text-sm ${step > 2
                   ? "bg-gradient-to-br from-orange-500 to-orange-600 border-transparent text-white shadow-lg shadow-orange-500/40"
-                  : step === 2 
+                  : step === 2
                     ? "bg-white border-orange-500 text-orange-600 ring-8 ring-orange-500/10 scale-110 shadow-sm"
                     : "bg-white border-slate-200 text-slate-400 group-hover:border-slate-300 group-hover:text-slate-600"
-              }`}>
+                }`}>
                 {step > 2 ? <Check className="h-5 w-5 stroke-[3]" /> : "2"}
               </div>
-              <span className={`text-[11px] md:text-sm font-bold mt-4 transition-colors whitespace-nowrap ${
-                step === 2 ? "text-orange-600" : "text-slate-500 font-semibold group-hover:text-slate-700"
-              }`}>
+              <span className={`text-[11px] md:text-sm font-bold mt-4 transition-colors whitespace-nowrap ${step === 2 ? "text-orange-600" : "text-slate-500 font-semibold group-hover:text-slate-700"
+                }`}>
                 Certificate Particulars
               </span>
             </button>
@@ -334,16 +330,14 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
               onClick={() => handleStepClick(3)}
               className="relative z-10 flex flex-col items-center focus:outline-none group"
             >
-              <div className={`w-12 h-12 rounded-full flex items-center justify-center border-[3px] transition-all duration-500 font-bold text-sm ${
-                step === 3 
+              <div className={`w-12 h-12 rounded-full flex items-center justify-center border-[3px] transition-all duration-500 font-bold text-sm ${step === 3
                   ? "bg-white border-orange-500 text-orange-600 ring-8 ring-orange-500/10 scale-110 shadow-sm"
                   : "bg-white border-slate-200 text-slate-400 group-hover:border-slate-300 group-hover:text-slate-600"
-              }`}>
+                }`}>
                 {step === 3 && initialData ? <Check className="h-5 w-5 stroke-[3]" /> : "3"}
               </div>
-              <span className={`text-[11px] md:text-sm font-bold mt-4 transition-colors whitespace-nowrap ${
-                step === 3 ? "text-orange-600" : "text-slate-500 font-semibold group-hover:text-slate-700"
-              }`}>
+              <span className={`text-[11px] md:text-sm font-bold mt-4 transition-colors whitespace-nowrap ${step === 3 ? "text-orange-600" : "text-slate-500 font-semibold group-hover:text-slate-700"
+                }`}>
                 Verification Result
               </span>
             </button>
@@ -351,7 +345,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
         </div>
 
         <Form {...form}>
-          <form 
+          <form
             onSubmit={(e) => {
               e.preventDefault();
               e.stopPropagation();
@@ -367,7 +361,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
             }}
             className="space-y-8 max-w-4xl mx-auto"
           >
-            
+
             {/* Step 1 Form Fields */}
             {step === 1 && (
               <div className="space-y-6 animate-step-in">
@@ -383,7 +377,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                       Step 1 of 3
                     </span>
                   </div>
-                  
+
                   <div className="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
                     {/* Left Panel: Receiving Department (Request Details) */}
                     <div className="space-y-5">
@@ -391,7 +385,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                         <Building2 className="h-4 w-4 text-orange-400" />
                         Receiving Department Details
                       </h3>
-                      
+
                       <div className="space-y-5">
                         {/* Quick Presets row */}
                         <div className="space-y-2.5">
@@ -432,7 +426,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                             </FormItem>
                           )}
                         />
-                        
+
                         <FormField
                           control={form.control}
                           name="memoDate"
@@ -457,7 +451,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                             </FormItem>
                           )}
                         />
-                        
+
                         <FormField
                           control={form.control}
                           name="toAuthority"
@@ -474,7 +468,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                             </FormItem>
                           )}
                         />
-                        
+
                         <FormField
                           control={form.control}
                           name="toZone"
@@ -500,7 +494,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                         <FileText className="h-4 w-4 text-orange-500" />
                         GP Outgoing Reference
                       </h3>
-                      
+
                       <div className="space-y-5">
                         <FormField
                           control={form.control}
@@ -532,7 +526,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                                 </div>
                               </FormControl>
                               <FormDescription className="text-[10px] text-slate-500 font-medium mt-1.5">
-                                {!initialData 
+                                {!initialData
                                   ? "Sequentially generated based on the selected GP memo year."
                                   : "The GP memo number is fixed and cannot be edited."}
                               </FormDescription>
@@ -677,7 +671,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                         </FormItem>
                       )}
                     />
-                    
+
                     <FormField
                       control={form.control}
                       name="address"
@@ -764,7 +758,7 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                           <FormControl>
                             <div className="relative">
                               <Building2 className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
-                              <Input className="pl-10 rounded-xl bg-slate-50/50 border-slate-200/80 focus:bg-white focus:border-orange-500 focus:ring-orange-500/20 hover:border-orange-300/50 transition-all shadow-sm h-11" placeholder="e.g. No. 3 Dhalpara Gram Panchayat" {...field} />
+                              <Input className="pl-10 rounded-xl bg-slate-50/50 border-slate-200/80 focus:bg-white focus:border-orange-500 focus:ring-orange-500/20 hover:border-orange-300/50 transition-all shadow-sm h-11" placeholder="e.g. No. 3 Kushmandi Gram Panchayat" {...field} />
                             </div>
                           </FormControl>
                           <FormMessage className="text-xs" />
@@ -802,20 +796,18 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                             {/* Genuine Card */}
                             <div
                               onClick={() => field.onChange("GENUINE")}
-                              className={`cursor-pointer rounded-[1.5rem] p-6 border-2 transition-all duration-300 flex flex-col items-center text-center gap-4 relative select-none hover:-translate-y-1 ${
-                                field.value === "GENUINE"
+                              className={`cursor-pointer rounded-[1.5rem] p-6 border-2 transition-all duration-300 flex flex-col items-center text-center gap-4 relative select-none hover:-translate-y-1 ${field.value === "GENUINE"
                                   ? "border-green-500 bg-green-50/50 shadow-lg shadow-green-100/50"
                                   : "border-slate-100 bg-white hover:border-slate-200 hover:shadow-md"
-                              }`}
+                                }`}
                             >
                               {field.value === "GENUINE" && (
                                 <div className="absolute top-4 right-4 bg-green-500 text-white rounded-full p-1 shadow-sm animate-in zoom-in duration-300">
                                   <Check className="h-3 w-3 stroke-[4]" />
                                 </div>
                               )}
-                              <div className={`p-4 rounded-[1.25rem] transition-colors duration-300 ${
-                                field.value === "GENUINE" ? "bg-green-100 text-green-600" : "bg-slate-100 text-slate-400"
-                              }`}>
+                              <div className={`p-4 rounded-[1.25rem] transition-colors duration-300 ${field.value === "GENUINE" ? "bg-green-100 text-green-600" : "bg-slate-100 text-slate-400"
+                                }`}>
                                 <CheckCircle2 className="h-8 w-8" />
                               </div>
                               <div>
@@ -829,20 +821,18 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                             {/* Not Genuine Card */}
                             <div
                               onClick={() => field.onChange("NOT_GENUINE")}
-                              className={`cursor-pointer rounded-[1.5rem] p-6 border-2 transition-all duration-300 flex flex-col items-center text-center gap-4 relative select-none hover:-translate-y-1 ${
-                                field.value === "NOT_GENUINE"
+                              className={`cursor-pointer rounded-[1.5rem] p-6 border-2 transition-all duration-300 flex flex-col items-center text-center gap-4 relative select-none hover:-translate-y-1 ${field.value === "NOT_GENUINE"
                                   ? "border-red-500 bg-red-50/50 shadow-lg shadow-red-100/50"
                                   : "border-slate-100 bg-white hover:border-slate-200 hover:shadow-md"
-                              }`}
+                                }`}
                             >
                               {field.value === "NOT_GENUINE" && (
                                 <div className="absolute top-4 right-4 bg-red-500 text-white rounded-full p-1 shadow-sm animate-in zoom-in duration-300">
                                   <Check className="h-3 w-3 stroke-[4]" />
                                 </div>
                               )}
-                              <div className={`p-4 rounded-[1.25rem] transition-colors duration-300 ${
-                                field.value === "NOT_GENUINE" ? "bg-red-100 text-red-600" : "bg-slate-100 text-slate-400"
-                              }`}>
+                              <div className={`p-4 rounded-[1.25rem] transition-colors duration-300 ${field.value === "NOT_GENUINE" ? "bg-red-100 text-red-600" : "bg-slate-100 text-slate-400"
+                                }`}>
                                 <XCircle className="h-8 w-8" />
                               </div>
                               <div>
@@ -856,20 +846,18 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                             {/* Not Available Card */}
                             <div
                               onClick={() => field.onChange("NOT_AVAILABLE")}
-                              className={`cursor-pointer rounded-[1.5rem] p-6 border-2 transition-all duration-300 flex flex-col items-center text-center gap-4 relative select-none hover:-translate-y-1 ${
-                                field.value === "NOT_AVAILABLE"
+                              className={`cursor-pointer rounded-[1.5rem] p-6 border-2 transition-all duration-300 flex flex-col items-center text-center gap-4 relative select-none hover:-translate-y-1 ${field.value === "NOT_AVAILABLE"
                                   ? "border-amber-500 bg-amber-50/50 shadow-lg shadow-amber-100/50"
                                   : "border-slate-100 bg-white hover:border-slate-200 hover:shadow-md"
-                              }`}
+                                }`}
                             >
                               {field.value === "NOT_AVAILABLE" && (
                                 <div className="absolute top-4 right-4 bg-amber-500 text-white rounded-full p-1 shadow-sm animate-in zoom-in duration-300">
                                   <Check className="h-3 w-3 stroke-[4]" />
                                 </div>
                               )}
-                              <div className={`p-4 rounded-[1.25rem] transition-colors duration-300 ${
-                                field.value === "NOT_AVAILABLE" ? "bg-amber-100 text-amber-600" : "bg-slate-100 text-slate-400"
-                              }`}>
+                              <div className={`p-4 rounded-[1.25rem] transition-colors duration-300 ${field.value === "NOT_AVAILABLE" ? "bg-amber-100 text-amber-600" : "bg-slate-100 text-slate-400"
+                                }`}>
                                 <AlertCircle className="h-8 w-8" />
                               </div>
                               <div>
@@ -920,11 +908,11 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                   </Button>
                 ) : (
                   onCancel && (
-                    <Button 
-                      type="button" 
-                      variant="outline" 
-                      onClick={onCancel} 
-                      disabled={isPending} 
+                    <Button
+                      type="button"
+                      variant="outline"
+                      onClick={onCancel}
+                      disabled={isPending}
                       className="border-slate-200 text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors rounded-xl h-11 px-6 text-sm font-semibold shadow-sm"
                     >
                       Cancel
@@ -944,10 +932,10 @@ export default function BirthVerificationForm({ initialData, onSuccess, onCancel
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 ) : (
-                  <Button 
-                    type="button" 
+                  <Button
+                    type="button"
                     onClick={form.handleSubmit(onSubmit)}
-                    className="bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white shadow-lg shadow-orange-500/30 transition-all active:scale-[0.98] rounded-xl h-11 px-8 text-sm font-bold flex items-center gap-2" 
+                    className="bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white shadow-lg shadow-orange-500/30 transition-all active:scale-[0.98] rounded-xl h-11 px-8 text-sm font-bold flex items-center gap-2"
                     disabled={isPending}
                   >
                     {isPending ? (

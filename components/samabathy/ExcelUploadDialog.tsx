@@ -37,7 +37,7 @@ export default function ExcelUploadDialog() {
       {
         applicantName: "John Doe",
         mobileNumber: "9876543210",
-        villageName: "Dhalpara",
+        villageName: "Kushmandi",
         deceasedName: "Jane Doe",
         relation: "Son",
         dateOfDeath: "2024-04-25",

@@ -179,17 +179,15 @@ export default function WorkForm({ initialData, masterData = {}, mode = "create"
             key={label}
             type="button"
             onClick={() => setStep(i)}
-            className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-colors shrink-0 ${
-              i === step
+            className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-colors shrink-0 ${i === step
                 ? "bg-primary text-primary-foreground shadow-sm"
                 : i < step
-                ? "bg-green-100 text-green-800 hover:bg-green-200"
-                : "bg-muted text-muted-foreground hover:bg-muted/80"
-            }`}
+                  ? "bg-green-100 text-green-800 hover:bg-green-200"
+                  : "bg-muted text-muted-foreground hover:bg-muted/80"
+              }`}
           >
-            <span className={`w-5 h-5 rounded-full flex items-center justify-center text-[10px] border ${
-              i === step ? "border-primary-foreground/30" : ""
-            }`}>
+            <span className={`w-5 h-5 rounded-full flex items-center justify-center text-[10px] border ${i === step ? "border-primary-foreground/30" : ""
+              }`}>
               {i < step ? "✓" : i + 1}
             </span>
             {label}
@@ -326,7 +324,7 @@ export default function WorkForm({ initialData, masterData = {}, mode = "create"
                   <Label>Gram Panchayat <span className="text-red-500">*</span></Label>
                   <Input
                     {...register("gramPanchayat")}
-                    placeholder="e.g. Dhalpara"
+                    placeholder="e.g. Kushmandi"
                     className={errors.gramPanchayat ? "border-red-400 focus:ring-red-400" : ""}
                   />
                   {errors.gramPanchayat && (

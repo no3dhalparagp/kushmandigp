@@ -69,9 +69,8 @@ export const Aocprint = ({ workdetails }: { workdetails: aoctype }) => {
 
       const inputs = [
         {
-          memo_number: `${
-            workdetails.aocmenonumber
-          }/${gpcode}/${workdetails.aocordeermemodate.getFullYear()}`,
+          memo_number: `${workdetails.aocmenonumber
+            }/${gpcode}/${workdetails.aocordeermemodate.getFullYear()}`,
           contract_date: formatDate(workdetails.aocordeermemodate),
           awardofcontile: `NIT No: ${nitString}, Work Sl. No.: ${workdetails.WorksDetail?.workslno}`,
           contractor_name: agencydetails?.name || "Unknown Contractor",
@@ -80,7 +79,7 @@ export const Aocprint = ({ workdetails }: { workdetails: aoctype }) => {
             workdetails.WorksDetail?.ApprovedActionPlanDetails.schemeName,
 
           nit_memo_details: nitString,
-          acceptance_text: `This is to inform you that your financial bid in response to the e-Tender ${nitString}, floated by Dhalpara Gram Panchayat under the Artho-O-Parikalpona Upa Samiti, for the following work, has been accepted`,
+          acceptance_text: `This is to inform you that your financial bid in response to the e-Tender ${nitString}, floated by Kushmandi Gram Panchayat under the Artho-O-Parikalpona Upa Samiti, for the following work, has been accepted`,
           work_details_table: [
             [
               "Name of Work:",

@@ -5,7 +5,10 @@
         "name": "logo",
         "type": "image",
         "content": "",
-        "position": { "x": 20, "y": 7 },
+        "position": {
+          "x": 20,
+          "y": 7
+        },
         "width": 22,
         "height": 18,
         "rotate": 0,
@@ -17,7 +20,10 @@
         "name": "field18",
         "type": "text",
         "content": "Office of The Pradhan",
-        "position": { "x": 20, "y": 7 },
+        "position": {
+          "x": 20,
+          "y": 7
+        },
         "width": 170,
         "height": 6,
         "rotate": 0,
@@ -38,8 +44,11 @@
       {
         "name": "field1",
         "type": "text",
-        "content": "No 3 Dhalpara Gram Panchayat",
-        "position": { "x": 20, "y": 13.5 },
+        "content": "No 4 Kushmandi Gram Panchayat",
+        "position": {
+          "x": 20,
+          "y": 13.5
+        },
         "width": 170,
         "height": 8,
         "rotate": 0,
@@ -61,7 +70,10 @@
         "name": "field2",
         "type": "text",
         "content": "Hili Development Block, Dakshin Dinajpur",
-        "position": { "x": 20, "y": 21.5 },
+        "position": {
+          "x": 20,
+          "y": 21.5
+        },
         "width": 170,
         "height": 5,
         "rotate": 0,
@@ -82,7 +94,10 @@
       {
         "name": "field15",
         "type": "line",
-        "position": { "x": 20, "y": 29 },
+        "position": {
+          "x": 20,
+          "y": 29
+        },
         "width": 170,
         "height": 0.3,
         "rotate": 0,
@@ -96,7 +111,10 @@
         "name": "cert_title",
         "type": "text",
         "content": "Family Linkage Certificate",
-        "position": { "x": 20, "y": 31 },
+        "position": {
+          "x": 20,
+          "y": 31
+        },
         "width": 170,
         "height": 7,
         "rotate": 0,
@@ -118,7 +136,10 @@
         "name": "field4",
         "type": "text",
         "content": "Certificate No:",
-        "position": { "x": 20, "y": 39.5 },
+        "position": {
+          "x": 20,
+          "y": 39.5
+        },
         "width": 30,
         "height": 5,
         "rotate": 0,
@@ -140,7 +161,10 @@
         "name": "ref",
         "type": "text",
         "content": "",
-        "position": { "x": 50, "y": 39.5 },
+        "position": {
+          "x": 50,
+          "y": 39.5
+        },
         "width": 60,
         "height": 5,
         "rotate": 0,
@@ -162,7 +186,10 @@
         "name": "field6",
         "type": "text",
         "content": "Date:",
-        "position": { "x": 145, "y": 39.5 },
+        "position": {
+          "x": 145,
+          "y": 39.5
+        },
         "width": 10,
         "height": 5,
         "rotate": 0,
@@ -184,7 +211,10 @@
         "name": "refdate",
         "type": "text",
         "content": "",
-        "position": { "x": 156, "y": 39.5 },
+        "position": {
+          "x": 156,
+          "y": 39.5
+        },
         "width": 34,
         "height": 5,
         "rotate": 0,
@@ -206,7 +236,10 @@
         "name": "body1",
         "type": "text",
         "content": "This is to certify that...",
-        "position": { "x": 20, "y": 47 },
+        "position": {
+          "x": 20,
+          "y": 47
+        },
         "width": 170,
         "height": 17,
         "rotate": 0,
@@ -228,7 +261,10 @@
         "name": "field10",
         "type": "text",
         "content": "Family Tree (Beneficiary Linkage):",
-        "position": { "x": 20, "y": 65 },
+        "position": {
+          "x": 20,
+          "y": 65
+        },
         "width": 170,
         "height": 5,
         "rotate": 0,
@@ -249,7 +285,10 @@
       {
         "name": "family_tree_image",
         "type": "image",
-        "position": { "x": 20, "y": 71 },
+        "position": {
+          "x": 20,
+          "y": 71
+        },
         "width": 170,
         "height": 86,
         "content": "",
@@ -262,7 +301,10 @@
         "name": "note_text",
         "type": "text",
         "content": "Note: Certificate issued based on submitted records and local verification.",
-        "position": { "x": 20, "y": 160 },
+        "position": {
+          "x": 20,
+          "y": 160
+        },
         "width": 170,
         "height": 8,
         "rotate": 0,
@@ -284,7 +326,10 @@
         "name": "field20",
         "type": "qrcode",
         "content": "https://pdfme.com/",
-        "position": { "x": 20, "y": 170 },
+        "position": {
+          "x": 20,
+          "y": 170
+        },
         "backgroundColor": "#ffffff",
         "barColor": "#000000",
         "width": 19,
@@ -296,8 +341,11 @@
       {
         "name": "field21",
         "type": "text",
-        "content": "https://www.dhalparagp.in",
-        "position": { "x": 20, "y": 190 },
+        "content": "https://www.Kushmandigp.in",
+        "position": {
+          "x": 20,
+          "y": 190
+        },
         "width": 42,
         "height": 4,
         "rotate": 0,
@@ -318,7 +366,10 @@
         "name": "digitally_signed",
         "type": "text",
         "content": "",
-        "position": { "x": 120, "y": 174 },
+        "position": {
+          "x": 120,
+          "y": 174
+        },
         "width": 70,
         "height": 10,
         "rotate": 0,
@@ -340,7 +391,10 @@
         "name": "field19",
         "type": "text",
         "content": "Signature of Pradhan",
-        "position": { "x": 120, "y": 185.5 },
+        "position": {
+          "x": 120,
+          "y": 185.5
+        },
         "width": 70,
         "height": 4.5,
         "rotate": 0,
@@ -361,8 +415,11 @@
       {
         "name": "field14",
         "type": "text",
-        "content": "Prodhan\nDhalpara Gram Panchayat\nHili Block, Dakshin Dinajpur",
-        "position": { "x": 120, "y": 191 },
+        "content": "Prodhan\nKushmandi Gram Panchayat\nHili Block, Dakshin Dinajpur",
+        "position": {
+          "x": 120,
+          "y": 191
+        },
         "width": 70,
         "height": 12,
         "rotate": 0,
@@ -385,7 +442,12 @@
   "basePdf": {
     "width": 210,
     "height": 297,
-    "padding": [5, 20, 5, 20]
+    "padding": [
+      5,
+      20,
+      5,
+      20
+    ]
   },
   "pdfmeVersion": "6.0.1"
 }

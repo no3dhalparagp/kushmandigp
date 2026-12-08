@@ -30,7 +30,7 @@ const Header = () => {
         {/* Top Navbar */}
         <div className="flex justify-between items-center py-1.5 border-b">
           <div className="flex items-center space-x-2">
-            
+
           </div>
           <div className="flex items-center space-x-2">
             {mounted && (
@@ -71,7 +71,7 @@ const Header = () => {
               src="/images/logo.png"
               width={70}
               height={25}
-              alt="Dhalpara Gram Panchayat Logo"
+              alt="Kushmandi Gram Panchayat Logo"
               sizes="(max-width: 768px) 50px, 70px"
               priority
               style={{ width: "auto", height: "auto" }}

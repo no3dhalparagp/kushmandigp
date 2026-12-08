@@ -17,9 +17,8 @@ function validateAttachments(files: File[]): string | null {
 
   for (const file of files) {
     if (file.size > emailConfig.maxAttachmentSize) {
-      return `File ${file.name} exceeds maximum size of ${
-        emailConfig.maxAttachmentSize / (1024 * 1024)
-      }MB`;
+      return `File ${file.name} exceeds maximum size of ${emailConfig.maxAttachmentSize / (1024 * 1024)
+        }MB`;
     }
     if (!emailConfig.allowedFileTypes.includes(file.type)) {
       return `File type ${file.type} is not allowed`;
@@ -94,7 +93,7 @@ export async function POST(request: Request) {
 
     // Send email using Resend with properly processed attachments
     const data = await resend.emails.send({
-      from: "dhalparagp<admin@dhalparagp.in>",
+      from: "Kushmandigp<admin@Kushmandigp.in>",
       to: [to, ...(cc ? [cc] : []), ...(bcc ? [bcc] : [])],
       subject: subject,
       html: content,
@@ -115,7 +114,7 @@ export async function POST(request: Request) {
         bcc: bcc ? [bcc] : [],
         subject,
         content,
-        from: "dhalparagp<admin@dhalparagp.in>",
+        from: "Kushmandigp<admin@Kushmandigp.in>",
       },
       attachments
     );

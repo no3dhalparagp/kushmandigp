@@ -124,10 +124,10 @@ const StartWorkNoticeEmail = ({
             <Text className="text-xs text-slate-500 mb-4">{gpaddress}</Text>
             <div className="flex justify-center gap-4">
               <Link
-                href="mailto:dhalparagp@rediffmail.com"
+                href="mailto:Kushmandigp@rediffmail.com"
                 className="text-orange-600 text-xs font-medium hover:underline"
               >
-                dhalparagp@rediffmail.com
+                Kushmandigp@rediffmail.com
               </Link>
               <span className="text-slate-300">|</span>
               <span className="text-slate-500 text-xs">03522-252037</span>

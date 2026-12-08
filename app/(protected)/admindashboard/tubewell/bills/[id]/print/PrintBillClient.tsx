@@ -368,19 +368,19 @@ export function PrintBillClient({ bill, gpProfile }: PrintBillClientProps) {
                 <div className="flex flex-col items-center">
                   <div className="w-32 h-16 border-b border-black mb-1"></div>
                   <p className="font-bold uppercase">Prodhan</p>
-                  <p>{gpProfile?.gpname || "No. 3 Dhalpara G.P."}</p>
+                  <p>{gpProfile?.gpname || "No. 3 Kushmandi G.P."}</p>
                   <p>{gpProfile?.blockname || "Hili Block"}, D/Dinajpur</p>
                 </div>
                 <div className="flex flex-col items-center">
                   <div className="w-32 h-16 border-b border-black mb-1"></div>
                   <p className="font-bold uppercase">Executive Assistant</p>
-                  <p>{gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat"}</p>
+                  <p>{gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat"}</p>
                   <p>P.O.- Trimohini, Dakshin Dinajpur</p>
                 </div>
                 <div className="flex flex-col items-center">
                   <div className="w-32 h-16 border-b border-black mb-1"></div>
                   <p className="font-bold uppercase">Nirman Sahayak</p>
-                  <p>{gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat"}</p>
+                  <p>{gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat"}</p>
                   <p>Trimohini, D/Dinajpur</p>
                 </div>
               </div>

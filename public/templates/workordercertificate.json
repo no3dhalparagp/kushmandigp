@@ -4,7 +4,7 @@
             {
                 "name": "gpname",
                 "type": "text",
-                "content": "No. 3 Dhalpara  Gram Panchayat",
+                "content": "No. 3 Kushmandi  Gram Panchayat",
                 "position": {
                     "x": 32.47,
                     "y": 8.89
@@ -671,7 +671,7 @@
             {
                 "name": "gpname2",
                 "type": "text",
-                "content": "No.3 Dhalpara Gram Panchayat",
+                "content": "No.3 Kushmandi Gram Panchayat",
                 "position": {
                     "x": 134.91,
                     "y": 200.51
@@ -786,7 +786,7 @@
                 },
                 "width": 111.39,
                 "height": 10.3504,
-                "content": "[[\"1.The Executive Assistant, Dhalpara GP\"],[\"2.The Nirman Sahayak, Dhalpara GP\"]]",
+                "content": "[[\"1.The Executive Assistant, Kushmandi GP\"],[\"2.The Nirman Sahayak, Kushmandi GP\"]]",
                 "showHead": false,
                 "head": [
                     "Name"
@@ -851,7 +851,7 @@
             {
                 "name": "gpname3",
                 "type": "text",
-                "content": "No.3 Dhalpara Gram Panchayat",
+                "content": "No.3 Kushmandi Gram Panchayat",
                 "position": {
                     "x": 143.36,
                     "y": 232.8

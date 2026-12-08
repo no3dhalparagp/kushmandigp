@@ -7,7 +7,7 @@ export const SAMABYATHI_VILLAGES = [
   "Haripur",
   "Sonapur",
   "Madhavpur",
-  "Dhalpara",
+  "Kushmandi",
   "Dabra",
   "Chapahat",
   "Iswarpara",

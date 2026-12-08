@@ -168,7 +168,7 @@ export default function DigitalCertificateForm({
       docChildAadhaar: false,
       docChildAadhaarUrl: "",
       docChildAadhaarPublicId: "",
-      declarationPlace: "Dhalpara",
+      declarationPlace: "Kushmandi",
       declarationDate: new Date(),
       applicantSignatureName: "",
       declarationAgreed: false,
@@ -1335,7 +1335,7 @@ export default function DigitalCertificateForm({
                     I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief. I understand that if any information is found to be false or incorrect, my application may be rejected and I may face legal consequences.
                   </p>
                   <p>
-                    I therefore request the Sub-Registrar of Births & Deaths, No. 3 Dhalpara Gram Panchayat, to kindly verify the records maintained in your office and issue the Digital Birth / Death Certificate as per my application.
+                    I therefore request the Sub-Registrar of Births & Deaths, No. 3 Kushmandi Gram Panchayat, to kindly verify the records maintained in your office and issue the Digital Birth / Death Certificate as per my application.
                   </p>
                 </div>
 
@@ -1358,7 +1358,7 @@ export default function DigitalCertificateForm({
                     <Label htmlFor="declarationPlace" className="text-xs">Place of Application</Label>
                     <Input
                       id="declarationPlace"
-                      defaultValue="Dhalpara"
+                      defaultValue="Kushmandi"
                       {...form.register("declarationPlace")}
                     />
                   </div>
@@ -1392,7 +1392,7 @@ export default function DigitalCertificateForm({
           <div>
             <h1 className="text-xl font-bold text-primary">Digital Certificate Application</h1>
             <p className="text-xs text-muted-foreground">
-              No. 3 Dhalpara Gram Panchayat • Sub-Registrar, Births & Deaths
+              No. 3 Kushmandi Gram Panchayat • Sub-Registrar, Births & Deaths
             </p>
           </div>
         </div>

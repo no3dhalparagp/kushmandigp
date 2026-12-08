@@ -105,10 +105,10 @@ const AwardNotificationEmail = ({
                 <Text>
                   📧{" "}
                   <Link
-                    href="mailto:dhalparagp@rediffmail.com"
+                    href="mailto:Kushmandigp@rediffmail.com"
                     className="text-[#2563eb] hover:underline"
                   >
-                    dhalparagp@rediffmail.com
+                    Kushmandigp@rediffmail.com
                   </Link>
                 </Text>
               </address>

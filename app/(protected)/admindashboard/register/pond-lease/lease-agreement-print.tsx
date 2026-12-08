@@ -599,8 +599,8 @@ export function LeaseAgreementPrint({ lease, trigger }: LeaseAgreementPrintProps
                 type="button"
                 onClick={() => setLangMode("bilingual")}
                 className={`px-2.5 py-1 rounded transition-all ${langMode === "bilingual"
-                    ? "bg-blue-600 text-white shadow-xs"
-                    : "text-slate-600 hover:text-slate-900"
+                  ? "bg-blue-600 text-white shadow-xs"
+                  : "text-slate-600 hover:text-slate-900"
                   }`}
               >
                 বাংলা + English
@@ -609,8 +609,8 @@ export function LeaseAgreementPrint({ lease, trigger }: LeaseAgreementPrintProps
                 type="button"
                 onClick={() => setLangMode("bengali")}
                 className={`px-2.5 py-1 rounded transition-all ${langMode === "bengali"
-                    ? "bg-blue-600 text-white shadow-xs"
-                    : "text-slate-600 hover:text-slate-900"
+                  ? "bg-blue-600 text-white shadow-xs"
+                  : "text-slate-600 hover:text-slate-900"
                   }`}
               >
                 বাংলা
@@ -619,8 +619,8 @@ export function LeaseAgreementPrint({ lease, trigger }: LeaseAgreementPrintProps
                 type="button"
                 onClick={() => setLangMode("english")}
                 className={`px-2.5 py-1 rounded transition-all ${langMode === "english"
-                    ? "bg-blue-600 text-white shadow-xs"
-                    : "text-slate-600 hover:text-slate-900"
+                  ? "bg-blue-600 text-white shadow-xs"
+                  : "text-slate-600 hover:text-slate-900"
                   }`}
               >
                 English
@@ -708,7 +708,7 @@ export function LeaseAgreementPrint({ lease, trigger }: LeaseAgreementPrintProps
                     <strong>৩ নং ধালপাড়া গ্রাম পঞ্চায়েত</strong>, পক্ষে প্রধান / কার্যনির্বাহী [...]
                     {(langMode === "bilingual" || langMode === "english") && (
                       <div style={{ fontSize: "7.8pt", color: "#64748b", marginTop: "2px", fontStyle: "italic" }}>
-                        (Office of the No. 3 Dhalpara Gram Panchayat, represented by Pradhan / EA)
+                        (Office of the No. 3 Kushmandi Gram Panchayat, represented by Pradhan / EA)
                       </div>
                     )}
                   </div>
@@ -742,7 +742,7 @@ export function LeaseAgreementPrint({ lease, trigger }: LeaseAgreementPrintProps
                 )}
                 {(langMode === "bilingual" || langMode === "english") && (
                   <p style={langMode === "bilingual" ? { fontSize: "7.8pt", color: "#475569", marginTop: "3px", fontStyle: "italic" } : undefined}>
-                    This Deed of Lease Agreement is executed on this <strong>{agreementDate}</strong> between <strong>No. 3 Dhalpara Gram Panchayat</strong> (&apos;Lessor&apos; / First Party) and <strong>{lease?.leasePartyName}</strong> (&apos;Lessee&apos; / Second Party)
+                    This Deed of Lease Agreement is executed on this <strong>{agreementDate}</strong> between <strong>No. 3 Kushmandi Gram Panchayat</strong> (&apos;Lessor&apos; / First Party) and <strong>{lease?.leasePartyName}</strong> (&apos;Lessee&apos; / Second Party)
                   </p>
                 )}
               </div>

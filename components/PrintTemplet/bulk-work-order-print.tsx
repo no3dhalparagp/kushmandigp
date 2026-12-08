@@ -37,7 +37,7 @@ export const BulkWorkOrderPrint = ({
         doc.setFont("helvetica", "bold");
         doc.setFontSize(22);
         doc.text(
-          gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat",
+          gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat",
           pageWidth / 2,
           18,
           { align: "center" },
@@ -48,7 +48,7 @@ export const BulkWorkOrderPrint = ({
         doc.setFontSize(10);
         doc.text(
           gpProfile?.gpaddress ||
-            "PO: Trimohini, Block: Hilli, District: Dakshin Dinajpur",
+          "PO: Trimohini, Block: Hilli, District: Dakshin Dinajpur",
           pageWidth / 2,
           24,
           { align: "center" },
@@ -199,7 +199,7 @@ export const BulkWorkOrderPrint = ({
         doc.setFont("helvetica", "bold");
         doc.setFontSize(10);
         doc.text("Pradhan", pageWidth - 45, finalY + 20, { align: "center" });
-        doc.text(gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat", pageWidth - 45, finalY + 25, { align: "center" });
+        doc.text(gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat", pageWidth - 45, finalY + 25, { align: "center" });
 
         // ================= MISTRI DECLARATION =================
         let nextY = finalY + 40;
@@ -250,7 +250,7 @@ export const BulkWorkOrderPrint = ({
 
         const cert1 = `It is hereby certified that the above tube well has been installed / repaired by Contractor / Mechanic Shri `;
         const cert2 = ` as per order. The tube well has been inspected and found to be functioning properly, and water is coming out satisfactorily. Therefore, the Contractor / Mechanic is recommended for payment of the work done.`;
-        
+
         const fullText = cert1 + (workOrder.mistri?.name || "") + cert2;
         doc.text(doc.splitTextToSize(fullText, pageWidth - 20), 10, nextY);
 

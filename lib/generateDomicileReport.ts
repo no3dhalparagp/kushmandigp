@@ -19,7 +19,7 @@ export function generateDomicileReport(data: DomicileEnquiryReport) {
   // Add GP Letterhead
   doc.setFontSize(14)
   doc.setFont("helvetica", "bold")
-  const headerText = "No 3 DHALPARA GRAM PANCHAYAT"
+  const headerText = "No 4 Kushmandi GRAM PANCHAYAT"
   cursorY = addWrappedText(headerText, pageWidth / 2, cursorY, { align: "center" })
   cursorY += 6 // Reduced spacing from 8 to 6
 
@@ -29,7 +29,7 @@ export function generateDomicileReport(data: DomicileEnquiryReport) {
   cursorY = addWrappedText(blockText, pageWidth / 2, cursorY, { align: "center" })
   cursorY += 6 // Reduced spacing
 
-  const contactText = "Phone: 03521-XXXXXX | Email: admin@dhalparagp.in"
+  const contactText = "Phone: 03521-XXXXXX | Email: admin@Kushmandigp.in"
   cursorY = addWrappedText(contactText, pageWidth / 2, cursorY, { align: "center" })
   cursorY += 15 // Reduced spacing from 30 to 15
 

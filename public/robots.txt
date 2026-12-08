@@ -5,4 +5,4 @@ Disallow: /agencydashboard/
 Disallow: /dashboard/
 Disallow: /employeedashboard/
 Disallow: /superadmindashboard/
-Sitemap: https://www.dhalparagp.in/sitemap.xml
+Sitemap: https://www.Kushmandigp.in/sitemap.xml

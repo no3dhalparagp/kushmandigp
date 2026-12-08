@@ -29,15 +29,13 @@ export default function Completationcertificate({
       const agencyname =
         paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency
           ?.agencydetails.agencyType === "FARM"
-          ? `${
-              paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency
-                ?.agencydetails.name
-            }${
-              paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency
-                ?.agencydetails.proprietorName
-                ? ` (${paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency?.agencydetails.proprietorName})`
-                : ""
-            }`
+          ? `${paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency
+            ?.agencydetails.name
+          }${paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency
+            ?.agencydetails.proprietorName
+            ? ` (${paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency?.agencydetails.proprietorName})`
+            : ""
+          }`
           : `${paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency?.agencydetails.name}`;
 
       const inputs = [
@@ -45,18 +43,15 @@ export default function Completationcertificate({
           agencydetails: `This is to certify that ${agencyname}, located at ${paymentdetails.AwardofContract?.workorderdetails?.[0]?.Bidagency?.agencydetails.contactDetails}, has successfully completed the following work:`,
           workname:
             paymentdetails.ApprovedActionPlanDetails.activityDescription,
-          nitdetails: `${
-            paymentdetails.nitDetails.memoNumber
-          }/${gpcode}/${paymentdetails.nitDetails.memoDate.getFullYear()} Date:-${formatDate(
-            paymentdetails.nitDetails.memoDate
-          )} Work Sl no ${paymentdetails.workslno}`,
-          workorderno: `${
-            paymentdetails.AwardofContract?.workodermenonumber
-          }/${gpcode}/${paymentdetails.AwardofContract?.workordeermemodate.getFullYear()} Date:-${
-            paymentdetails.AwardofContract?.workordeermemodate
+          nitdetails: `${paymentdetails.nitDetails.memoNumber
+            }/${gpcode}/${paymentdetails.nitDetails.memoDate.getFullYear()} Date:-${formatDate(
+              paymentdetails.nitDetails.memoDate
+            )} Work Sl no ${paymentdetails.workslno}`,
+          workorderno: `${paymentdetails.AwardofContract?.workodermenonumber
+            }/${gpcode}/${paymentdetails.AwardofContract?.workordeermemodate.getFullYear()} Date:-${paymentdetails.AwardofContract?.workordeermemodate
               ? formatDate(paymentdetails.AwardofContract?.workordeermemodate)
               : "N/A"
-          }`,
+            }`,
           completationdate: paymentdetails.completionDate
             ? formatDate(paymentdetails.completionDate)
             : "N/A",
@@ -86,16 +81,14 @@ export default function Completationcertificate({
               .toFixed(2);
             return `${amounts.join(" + ")} = ${total}`;
           })(),
-          qrcode: `https://www.dhalparagp.in/services/e-governance/workorder-verification?id=${paymentdetails.id}`,
+          qrcode: `https://www.Kushmandigp.in/services/e-governance/workorder-verification?id=${paymentdetails.id}`,
 
-          certificateno: `Certificate No: ${paymentdetails.completionDate?.getFullYear()}${paymentdetails.completionDate?.getMonth()}-${
-            paymentdetails.AwardofContract?.workodermenonumber
-          }-${paymentdetails.nitDetails.memoNumber}`,
-          certificatedate: `Date:${
-            paymentdetails.completionDate
+          certificateno: `Certificate No: ${paymentdetails.completionDate?.getFullYear()}${paymentdetails.completionDate?.getMonth()}-${paymentdetails.AwardofContract?.workodermenonumber
+            }-${paymentdetails.nitDetails.memoNumber}`,
+          certificatedate: `Date:${paymentdetails.completionDate
               ? formatDate(paymentdetails.completionDate)
               : ""
-          }`,
+            }`,
         },
       ];
 

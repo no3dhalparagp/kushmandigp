@@ -43,7 +43,7 @@ const WorkOrderConfirmation = ({
           {/* Header */}
           <Section className="bg-white px-6 py-8 text-center rounded-t-lg shadow-sm">
             <Heading className="text-2xl font-bold text-gray-900 mb-2">
-              Dhalpara Gram Panchayat
+              Kushmandi Gram Panchayat
             </Heading>
             <Text className="text-gray-600">Work Order Confirmation</Text>
           </Section>
@@ -136,21 +136,21 @@ const WorkOrderConfirmation = ({
           <Hr className="border-gray-200 my-6" />
           <Section className="text-center px-6 py-4 bg-white rounded-b-lg shadow-sm">
             <Text className="text-sm font-semibold text-gray-800 mb-2">
-              Dhalpara Gram Panchayat
+              Kushmandi Gram Panchayat
             </Text>
             <Text className="text-sm text-gray-600 mb-2">
               Contact us:
               <Link
-                href={`mailto:dhalparagp@rediffmail.com`}
+                href={`mailto:Kushmandigp@rediffmail.com`}
                 className="text-orange-600 ml-1 hover:underline"
               >
-                dhalparagp@rediffmail.com
+                Kushmandigp@rediffmail.com
               </Link>
               <span className="mx-2">|</span>
               <span>{8942805098}</span>
             </Text>
             <Text className="text-xs text-gray-400 mt-4">
-              This is an official work order from Dhalpara Gram Panchayat.
+              This is an official work order from Kushmandi Gram Panchayat.
               Please retain for your records.
             </Text>
           </Section>

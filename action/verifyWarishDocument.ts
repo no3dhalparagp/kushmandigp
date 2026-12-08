@@ -36,7 +36,7 @@ export async function verifyDocument(
     return {
       success: true,
       message:
-        "The document is authentic and was issued by Dhalpara Gram Panchayat.",
+        "The document is authentic and was issued by Kushmandi Gram Panchayat.",
     };
   } else {
     return {

@@ -116,12 +116,12 @@ export const internalAuditReportSchema = z.object({
   reportNo: z.string().min(1, "Report No is required"),
   financialYear: z.string().min(1, "Financial Year is required"),
   quarter: z.string().min(1, "Quarter is required"), // Q1 | Q2 | Q3 | Q4
-  
+
   // Auditee's Profile
-  gpName: z.string().default("Dhalpara Gram Panchayat"),
+  gpName: z.string().default("Kushmandi Gram Panchayat"),
   blockAndDistrict: z.string().default("Hilli, Dakshin Dinajpur"),
   riskCategory: z.string().default("Low"),
-  gpAddressAndPhone: z.string().default("Vill & P.O - Dhalpara, P.S - Hilli, Dist - Dakshin Dinajpur, Mob: 9733230635"),
+  gpAddressAndPhone: z.string().default("Vill & P.O - Kushmandi, P.S - Hilli, Dist - Dakshin Dinajpur, Mob: 9733230635"),
 
   // Auditor's Profile
   auditPartyMembers: z.string().default(""),

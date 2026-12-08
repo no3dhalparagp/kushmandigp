@@ -191,7 +191,7 @@ export function CertificatePrintTemplate({
   const t = TRANSLATIONS[lang];
 
   const origin =
-    typeof window !== "undefined" ? window.location.origin : "https://dhalparagp.in";
+    typeof window !== "undefined" ? window.location.origin : "https://Kushmandigp.in";
   const verifyUrl = `${origin}/verify-burial-cremation?code=${encodeURIComponent(
     certificate.verificationCode
   )}`;
@@ -410,15 +410,15 @@ export function CertificatePrintTemplate({
             <p className="text-sm leading-relaxed text-justify mb-5">
               {isCremation
                 ? t.cremationDeclaration(
-                    certificate.gpName,
-                    certificate.disposalPlaceName,
-                    fmtDate(certificate.dateOfDisposal)
-                  )
+                  certificate.gpName,
+                  certificate.disposalPlaceName,
+                  fmtDate(certificate.dateOfDisposal)
+                )
                 : t.burialDeclaration(
-                    certificate.gpName,
-                    certificate.disposalPlaceName,
-                    fmtDate(certificate.dateOfDisposal)
-                  )}
+                  certificate.gpName,
+                  certificate.disposalPlaceName,
+                  fmtDate(certificate.dateOfDisposal)
+                )}
             </p>
 
             {/* Particulars Table */}

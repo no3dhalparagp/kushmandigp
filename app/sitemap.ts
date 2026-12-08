@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 
-const BASE_URL = "https://www.dhalparagp.in";
+const BASE_URL = "https://www.Kushmandigp.in";
 
 // Next.js generateSitemaps allows splitting a large sitemap into smaller files.
 // For demonstration, we split the pages into 5 categories.

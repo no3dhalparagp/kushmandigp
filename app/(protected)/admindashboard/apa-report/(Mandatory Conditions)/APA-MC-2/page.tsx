@@ -50,7 +50,7 @@ const inspectionSchema = z.object({
   fundName: z.string().min(1, "Fund name is required"),
   workOrderAmount: z.coerce.number().positive("Amount must be positive"),
   billAmount: z.coerce.number().positive("Amount must be positive"),
-  
+
   // Inspection parameters
   planStatus: z.enum(["EXIST", "NOT_EXIST"]),
   nitPublication: z.enum(["EXIST", "NOT_EXIST"]),
@@ -70,14 +70,14 @@ const inspectionSchema = z.object({
   warrantyDocument: z.enum(["EXIST", "NOT_EXIST", "N/A"]),
   mbStatus: z.enum(["COMPLETED", "INCOMPLETE"]),
   workDocumentation: z.enum(["OK", "NOT_OK"]),
-  
+
   // Overall observation
   planRelated: z.enum(["Satisfactory", "Not satisfactory"]),
   procurementRelated: z.enum(["Satisfactory", "Not satisfactory"]),
   technicalAspect: z.enum(["Satisfactory", "Not satisfactory"]),
-  
+
   measuresSuggested: z.string().optional(),
-  
+
   // Personnel
   personnel: z.array(z.object({
     name: z.string().min(1, "Name is required"),
@@ -91,7 +91,7 @@ type InspectionFormData = z.infer<typeof inspectionSchema>;
 // Mock database data
 const mockDatabase: Record<string, InspectionFormData> = {
   "88922790": {
-    grant: "NO.3 DHALPARA",
+    grant: "NO.3 Kushmandi",
     district: "DAKSHIN DINAPUR",
     panchayat: "",
     block: "HILI",
@@ -131,12 +131,12 @@ const mockDatabase: Record<string, InspectionFormData> = {
     ]
   },
   "89093178": {
-    grant: "NO.3 DHALPARA",
+    grant: "NO.3 Kushmandi",
     district: "DAKSHIN DINAPUR",
     panchayat: "",
     block: "HILI",
     dateOfVisit: new Date("2025-06-09"),
-    schemeName: "Construction of CC Road from house of Silash Hasda Mandal towards house of Abar Ali at Dhalpara Sansad",
+    schemeName: "Construction of CC Road from house of Silash Hasda Mandal towards house of Abar Ali at Kushmandi Sansad",
     activityCode: "89093178",
     schemeId: "89093178",
     fundName: "15TH CFC",
@@ -270,24 +270,24 @@ export default function SchemeInspectionForm() {
               </SelectContent>
             </Select>
           </div>
-          
+
           <div className="flex gap-3">
-            <Button 
-              variant="outline" 
+            <Button
+              variant="outline"
               onClick={() => form.reset()}
               className="flex-1 border-orange-300 text-orange-700 hover:bg-orange-50"
             >
               Reset Form
             </Button>
-            <Button 
-              variant="secondary" 
+            <Button
+              variant="secondary"
               onClick={() => navigator.clipboard.writeText(JSON.stringify(form.getValues(), null, 2))}
               className="flex-1"
             >
               Copy Data
             </Button>
           </div>
-          
+
           <div className="bg-orange-50 p-3 rounded-lg border border-orange-100">
             <p className="text-sm text-orange-700 flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -320,9 +320,9 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Grant</FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="Enter grant" 
-                          {...field} 
+                        <Input
+                          placeholder="Enter grant"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -330,7 +330,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="district"
@@ -338,9 +338,9 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">District</FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="Enter district" 
-                          {...field} 
+                        <Input
+                          placeholder="Enter district"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -348,7 +348,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="block"
@@ -356,9 +356,9 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Block</FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="Enter block" 
-                          {...field} 
+                        <Input
+                          placeholder="Enter block"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -366,7 +366,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="dateOfVisit"
@@ -409,7 +409,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="schemeName"
@@ -417,9 +417,9 @@ export default function SchemeInspectionForm() {
                     <FormItem className="md:col-span-2">
                       <FormLabel className="font-medium text-gray-700">Scheme Name</FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="Enter scheme name" 
-                          {...field} 
+                        <Input
+                          placeholder="Enter scheme name"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -427,7 +427,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="activityCode"
@@ -435,9 +435,9 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Activity Code</FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="Enter activity code" 
-                          {...field} 
+                        <Input
+                          placeholder="Enter activity code"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -445,7 +445,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="schemeId"
@@ -453,9 +453,9 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Scheme ID</FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="Enter scheme ID" 
-                          {...field} 
+                        <Input
+                          placeholder="Enter scheme ID"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -463,7 +463,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="fundName"
@@ -471,9 +471,9 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Fund Name</FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="Enter fund name" 
-                          {...field} 
+                        <Input
+                          placeholder="Enter fund name"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -481,7 +481,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="workOrderAmount"
@@ -489,10 +489,10 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Work Order Amount (₹)</FormLabel>
                       <FormControl>
-                        <Input 
-                          type="number" 
-                          placeholder="Enter amount" 
-                          {...field} 
+                        <Input
+                          type="number"
+                          placeholder="Enter amount"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -500,7 +500,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="billAmount"
@@ -508,10 +508,10 @@ export default function SchemeInspectionForm() {
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Bill Amount (₹)</FormLabel>
                       <FormControl>
-                        <Input 
-                          type="number" 
-                          placeholder="Enter amount" 
-                          {...field} 
+                        <Input
+                          type="number"
+                          placeholder="Enter amount"
+                          {...field}
                           className="bg-gray-50 border-gray-300"
                         />
                       </FormControl>
@@ -566,7 +566,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* NIT Publication */}
                 <FormField
                   control={form.control}
@@ -598,7 +598,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Bidder Documents */}
                 <FormField
                   control={form.control}
@@ -630,7 +630,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Comparative Statement */}
                 <FormField
                   control={form.control}
@@ -662,7 +662,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Award of Contract */}
                 <FormField
                   control={form.control}
@@ -694,7 +694,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Agreement Paper */}
                 <FormField
                   control={form.control}
@@ -726,7 +726,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Work Order */}
                 <FormField
                   control={form.control}
@@ -758,7 +758,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* NPR Estimate */}
                 <FormField
                   control={form.control}
@@ -790,7 +790,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Drawing */}
                 <FormField
                   control={form.control}
@@ -822,7 +822,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* LFE Vetting */}
                 <FormField
                   control={form.control}
@@ -854,7 +854,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Land Record */}
                 <FormField
                   control={form.control}
@@ -892,7 +892,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Material Testing */}
                 <FormField
                   control={form.control}
@@ -924,7 +924,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Asset Strength */}
                 <FormField
                   control={form.control}
@@ -956,7 +956,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Measurement Verification */}
                 <FormField
                   control={form.control}
@@ -988,7 +988,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* IS Certificate */}
                 <FormField
                   control={form.control}
@@ -1026,7 +1026,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Warranty Document */}
                 <FormField
                   control={form.control}
@@ -1064,7 +1064,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* MB Status */}
                 <FormField
                   control={form.control}
@@ -1096,7 +1096,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Work Documentation */}
                 <FormField
                   control={form.control}
@@ -1176,7 +1176,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Procurement Related */}
                 <FormField
                   control={form.control}
@@ -1208,7 +1208,7 @@ export default function SchemeInspectionForm() {
                     </FormItem>
                   )}
                 />
-                
+
                 {/* Technical Aspect */}
                 <FormField
                   control={form.control}
@@ -1241,7 +1241,7 @@ export default function SchemeInspectionForm() {
                   )}
                 />
               </div>
-              
+
               <FormField
                 control={form.control}
                 name="measuresSuggested"
@@ -1298,9 +1298,9 @@ export default function SchemeInspectionForm() {
                         <FormItem>
                           <FormLabel className="font-medium text-gray-700">Name</FormLabel>
                           <FormControl>
-                            <Input 
-                              placeholder="Full name" 
-                              {...field} 
+                            <Input
+                              placeholder="Full name"
+                              {...field}
                               className="bg-gray-50 border-gray-300"
                             />
                           </FormControl>
@@ -1308,7 +1308,7 @@ export default function SchemeInspectionForm() {
                         </FormItem>
                       )}
                     />
-                    
+
                     <FormField
                       control={form.control}
                       name={`personnel.${index}.designation`}
@@ -1316,9 +1316,9 @@ export default function SchemeInspectionForm() {
                         <FormItem>
                           <FormLabel className="font-medium text-gray-700">Designation</FormLabel>
                           <FormControl>
-                            <Input 
-                              placeholder="Position/Role" 
-                              {...field} 
+                            <Input
+                              placeholder="Position/Role"
+                              {...field}
                               className="bg-gray-50 border-gray-300"
                             />
                           </FormControl>
@@ -1326,14 +1326,14 @@ export default function SchemeInspectionForm() {
                         </FormItem>
                       )}
                     />
-                    
+
                     <FormItem>
                       <FormLabel className="font-medium text-gray-700">Signature</FormLabel>
                       <div className="h-10 flex items-center justify-center border-2 border-dashed rounded-md bg-gray-50 text-gray-400">
                         {field.signature ? "Signature uploaded" : "No signature"}
                       </div>
                     </FormItem>
-                    
+
                     <div className="flex justify-end">
                       <Button
                         type="button"
@@ -1352,15 +1352,15 @@ export default function SchemeInspectionForm() {
           </Card>
 
           <div className="flex justify-end gap-4 mt-8 pt-6 border-t border-gray-200">
-            <Button 
-              type="button" 
-              variant="outline" 
+            <Button
+              type="button"
+              variant="outline"
               className="border-gray-300 text-gray-700 hover:bg-gray-50"
             >
               Save Draft
             </Button>
-            <Button 
-              type="submit" 
+            <Button
+              type="submit"
               disabled={isSubmitting}
               className="bg-gradient-to-r from-orange-600 to-orange-700 hover:from-orange-700 hover:to-orange-800 shadow-md"
             >

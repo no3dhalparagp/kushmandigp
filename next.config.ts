@@ -1,7 +1,7 @@
 import type { NextConfig } from "next"
 const nextConfig = {
-  
-  
+
+
   reactStrictMode: true,
   transpilePackages: ["@pdfme/generator", "@pdfme/common", "@pdfme/schemas"],
   turbopack: {},
@@ -19,7 +19,7 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "dhalparagpbuscket.s3.us-east-2.amazonaws.com",
+        hostname: "Kushmandigpbuscket.s3.us-east-2.amazonaws.com",
         pathname: "**",
       },
     ],

@@ -7,7 +7,7 @@ import { StatsCard } from "./_components/stats-card";
 import { PageHeader } from "./_components/page-header";
 
 export const metadata = {
-  title: "Tubewell Management System | Dhalpara Gram Panchayat",
+  title: "Tubewell Management System | Kushmandi Gram Panchayat",
   description: "Complete management dashboard for tubewells, including registers, surveys, materials, and repair requests.",
 };
 
@@ -21,7 +21,7 @@ export default async function TubewellDashboardPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         <PageHeader
           title="Tubewell Management"
-          description="Complete water asset system for Dhalpara Gram Panchayat — register, maintain, and track all tubewells."
+          description="Complete water asset system for Kushmandi Gram Panchayat — register, maintain, and track all tubewells."
           icon="Wrench"
         >
           <div className="flex gap-3 flex-wrap">

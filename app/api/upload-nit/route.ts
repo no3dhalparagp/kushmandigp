@@ -75,7 +75,7 @@ export async function POST(req: NextRequest) {
     await db.notice.create({
       data: {
         title: `${nitDetails.memoNumber}/${gpcode}/${nitDetails.memoDate.getFullYear()}`,
-        description: "Dhalpara Gram Panchayat",
+        description: "Kushmandi Gram Panchayat",
         department: "P&rd",
         type: "Tender",
         reference: `${nitDetails.memoNumber}/${gpcode}/${nitDetails.memoDate.getFullYear()}`,

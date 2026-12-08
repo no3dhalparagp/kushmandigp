@@ -87,18 +87,15 @@ export async function fetchWorkData(workIds: string[]) {
         agencydetails: `This is to certify that ${agencyName}, located at ${agencyAddress}, has successfully completed:`,
         workname:
           work.ApprovedActionPlanDetails?.activityDescription || "Unnamed Work",
-        nitdetails: `${work.nitDetails?.memoNumber || "N/A"}/${gpcode}/${
-          work.nitDetails?.memoDate
+        nitdetails: `${work.nitDetails?.memoNumber || "N/A"}/${gpcode}/${work.nitDetails?.memoDate
             ? parseDate(work.nitDetails.memoDate).getFullYear()
             : "N/A"
-        } Date: ${memoDate} | Sl.No: ${work.workslno || work.id}`,
-        workorderno: `${
-          work.AwardofContract?.workodermenonumber || "N/A"
-        }/${gpcode}/${
-          work.AwardofContract?.workordeermemodate
+          } Date: ${memoDate} | Sl.No: ${work.workslno || work.id}`,
+        workorderno: `${work.AwardofContract?.workodermenonumber || "N/A"
+          }/${gpcode}/${work.AwardofContract?.workordeermemodate
             ? parseDate(work.AwardofContract.workordeermemodate).getFullYear()
             : "N/A"
-        } Date: ${workOrderDate}`,
+          } Date: ${workOrderDate}`,
         completationdate: work.completionDate
           ? formatDate(parseDate(work.completionDate))
           : "Not Completed",
@@ -107,13 +104,11 @@ export async function fetchWorkData(workIds: string[]) {
           paymentDetails.map((p) => p.grossBillAmount)
         ),
         netbill: formatPaymentValues(paymentDetails.map((p) => p.netAmt)),
-        qrcode: `https://www.dhalparagp.in/work-verification/${work.id}`,
-        certificateno: `Certificate No: ${work.completionDate?.getFullYear()}${work.completionDate?.getMonth()}-${
-          work.AwardofContract?.workodermenonumber
-        }-${work.nitDetails.memoNumber}`,
-        certificatedate: `Date:${
-          work.completionDate ? formatDate(work.completionDate) : ""
-        }`,
+        qrcode: `https://www.Kushmandigp.in/work-verification/${work.id}`,
+        certificateno: `Certificate No: ${work.completionDate?.getFullYear()}${work.completionDate?.getMonth()}-${work.AwardofContract?.workodermenonumber
+          }-${work.nitDetails.memoNumber}`,
+        certificatedate: `Date:${work.completionDate ? formatDate(work.completionDate) : ""
+          }`,
       };
     });
   } catch (error) {

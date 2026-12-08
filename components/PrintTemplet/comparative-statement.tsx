@@ -146,24 +146,21 @@ export default function PDFGeneratorComponent({
       const inputs = [
         {
           field4: "Comparative Statement",
-          field9: `Tender Ref:- ${
-            comparativeStatement.nitDetails.memoNumber
-          }/${gpcode}/${new Date(
-            comparativeStatement.nitDetails.memoDate,
-          ).getFullYear()} Dated: ${formatDate(
-            comparativeStatement.nitDetails.memoDate,
-          )} Sl No. ${comparativeStatement.workslno}`,
+          field9: `Tender Ref:- ${comparativeStatement.nitDetails.memoNumber
+            }/${gpcode}/${new Date(
+              comparativeStatement.nitDetails.memoDate,
+            ).getFullYear()} Dated: ${formatDate(
+              comparativeStatement.nitDetails.memoDate,
+            )} Sl No. ${comparativeStatement.workslno}`,
           field5: "SCHEDULE OF WORK / ITEM(S)",
-          field6: `Tender Inviting Authority: No 3 Dhalpara Gram Panchayat , Vill- Kismatdapat, PO: Trimohini, P.S- Hili Dakshin Dinajpur`,
-          field7: `Name of Work: ${
-            comparativeStatement.ApprovedActionPlanDetails
-              .activityDescription || "N/A"
-          }-${comparativeStatement.ApprovedActionPlanDetails.activityCode}`,
+          field6: `Tender Inviting Authority: No 4 Kushmandi Gram Panchayat , Vill- Kismatdapat, PO: Trimohini, P.S- Hili Dakshin Dinajpur`,
+          field7: `Name of Work: ${comparativeStatement.ApprovedActionPlanDetails
+            .activityDescription || "N/A"
+            }-${comparativeStatement.ApprovedActionPlanDetails.activityCode}`,
           field8:
             sortedAgencies.length > 0 && sortedAgencies[0].biddingAmount
-              ? `Lowest Amount Quoted BY: ${
-                  sortedAgencies[0].agencydetails.name
-                }(${sortedAgencies[0].biddingAmount.toFixed(2)})`
+              ? `Lowest Amount Quoted BY: ${sortedAgencies[0].agencydetails.name
+              }(${sortedAgencies[0].biddingAmount.toFixed(2)})`
               : "No bids received",
           field30:
             "Full Signature of Sanchalaks', Artha-O-Parikalpana Upa-Samiti",
@@ -187,19 +184,17 @@ export default function PDFGeneratorComponent({
               diffPercent === 0
                 ? "At Estimate"
                 : `${diffPercent < 0 ? "-" : "+"}${Math.abs(
-                    diffPercent,
-                  ).toFixed(3)}%`;
+                  diffPercent,
+                ).toFixed(3)}%`;
 
             return [
               (index + 1).toString(), // SL NO.
-              `${
-                agency?.agencydetails?.agencyType === "FARM"
-                  ? `${agency?.agencydetails?.name}${
-                      agency?.agencydetails?.proprietorName
-                        ? ` (${agency.agencydetails.proprietorName})`
-                        : ""
-                    }`
-                  : agency?.agencydetails?.name
+              `${agency?.agencydetails?.agencyType === "FARM"
+                ? `${agency?.agencydetails?.name}${agency?.agencydetails?.proprietorName
+                  ? ` (${agency.agencydetails.proprietorName})`
+                  : ""
+                }`
+                : agency?.agencydetails?.name
               }`,
               // Name of Agency
               estimatedAmount.toFixed(2), // Estimated Rate
@@ -229,9 +224,8 @@ export default function PDFGeneratorComponent({
 
       const link = document.createElement("a");
       link.href = url;
-      link.download = `Comparative_Statement_${
-        comparativeStatement.id || "unknown"
-      }_${new Date().toISOString().slice(0, 10)}.pdf`;
+      link.download = `Comparative_Statement_${comparativeStatement.id || "unknown"
+        }_${new Date().toISOString().slice(0, 10)}.pdf`;
       document.body.appendChild(link);
       link.click();
 

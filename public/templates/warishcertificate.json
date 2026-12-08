@@ -4,7 +4,7 @@
       {
         "name": "field1",
         "type": "text",
-        "content": "No 3 Dhalpara Gram Panchayat",
+        "content": "No 4 Kushmandi Gram Panchayat",
         "position": {
           "x": 20,
           "y": 12
@@ -347,7 +347,7 @@
       {
         "name": "field14",
         "type": "text",
-        "content": "No 3 Dhalpara Gram Panchayat\t\nHili Block, Dakshin Dinajpur\t",
+        "content": "No 4 Kushmandi Gram Panchayat\t\nHili Block, Dakshin Dinajpur\t",
         "position": {
           "x": 120.94,
           "y": 118.47
@@ -509,7 +509,7 @@
       {
         "name": "field21",
         "type": "text",
-        "content": "https://www.dhalparagp.in",
+        "content": "https://www.Kushmandigp.in",
         "position": {
           "x": 20,
           "y": 128.29

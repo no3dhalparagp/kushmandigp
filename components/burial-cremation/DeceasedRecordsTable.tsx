@@ -181,7 +181,7 @@ export function DeceasedRecordsTable({
   const [approvalRemarks, setApprovalRemarks] = useState("");
 
   const [issueModal, setIssueModal] = useState<DeceasedRecordItem | null>(null);
-  const [issuePlace, setIssuePlace] = useState("Dhalpara");
+  const [issuePlace, setIssuePlace] = useState("Kushmandi");
   const [authorityName, setAuthorityName] = useState(defaultAuthorityName);
   const [authorityDesignation, setAuthorityDesignation] = useState(
     "Pradhan / Authorized Officer"
@@ -921,8 +921,8 @@ export function DeceasedRecordsTable({
               {busy
                 ? "Processing..."
                 : approvalModal?.action === "APPROVE"
-                ? "Confirm Approval"
-                : "Confirm Rejection"}
+                  ? "Confirm Approval"
+                  : "Confirm Rejection"}
             </Button>
           </DialogFooter>
         </DialogContent>

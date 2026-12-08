@@ -73,39 +73,37 @@ const getDefaultFormValues = (type: "combined" | "residence"): EnquiryReportForm
   blockName: "Hili Development Block",
   district: "Dakshin Dinajpur",
   policeStation: "Hili",
-  gramPanchayat: "Dhalpara",
+  gramPanchayat: "Kushmandi",
   documents: getDefaultDocs(type),
 });
 
 // Extracted DocumentItem component with memoization
-const DocumentItem = memo(({ 
-  doc, 
-  index, 
-  onToggleChecked, 
-  onUpdateDetails 
-}: { 
-  doc: any; 
-  index: number; 
+const DocumentItem = memo(({
+  doc,
+  index,
+  onToggleChecked,
+  onUpdateDetails
+}: {
+  doc: any;
+  index: number;
   onToggleChecked: (index: number) => void;
   onUpdateDetails: (index: number, details: string) => void;
 }) => {
   return (
     <div
-      className={`relative group rounded-xl border transition-all duration-300 cursor-pointer overflow-hidden ${
-        doc.checked
+      className={`relative group rounded-xl border transition-all duration-300 cursor-pointer overflow-hidden ${doc.checked
           ? "border-indigo-400 bg-indigo-50/50 shadow-sm ring-1 ring-indigo-400/20"
           : "border-gray-200 bg-white hover:border-indigo-300 hover:shadow-sm"
-      }`}
+        }`}
       onClick={() => onToggleChecked(index)}
     >
       <div className="p-4">
         <div className="flex items-start gap-3">
           <div
-            className={`mt-0.5 p-2 rounded-lg transition-colors shadow-sm ${
-              doc.checked
+            className={`mt-0.5 p-2 rounded-lg transition-colors shadow-sm ${doc.checked
                 ? "bg-indigo-600 text-white"
                 : "bg-gray-100 text-gray-500 group-hover:bg-indigo-50 group-hover:text-indigo-600"
-            }`}
+              }`}
           >
             <FileText className="w-4 h-4" />
           </div>
@@ -204,7 +202,7 @@ export default function EnquiryReportClient() {
         setValue("fatherName", appData.fatherName || appData.spouseName || "");
         setValue("villageName", appData.villageName || "");
         setValue("postOffice", appData.postOffice || "");
-        
+
         // Load saved report if exists
         try {
           const savedReport = await getEnquiryReport(appData.id);
@@ -347,7 +345,7 @@ export default function EnquiryReportClient() {
           setValue("fatherName", appData.fatherName || appData.spouseName || "");
           setValue("villageName", appData.villageName || "");
           setValue("postOffice", appData.postOffice || "");
-          
+
           try {
             const savedReport = await getEnquiryReport(appData.id);
             if (savedReport) {
@@ -409,7 +407,7 @@ export default function EnquiryReportClient() {
             blockName: savedReport.blockName || "Hili Development Block",
             district: savedReport.district || "Dakshin Dinajpur",
             policeStation: savedReport.policeStation || "Hili",
-            gramPanchayat: savedReport.gramPanchayat || "Dhalpara",
+            gramPanchayat: savedReport.gramPanchayat || "Kushmandi",
             documents: savedReport.docsDetails as any[] || getDefaultDocs(type),
           });
           setApplicationData(null);
@@ -440,7 +438,7 @@ export default function EnquiryReportClient() {
     <div className="container mx-auto px-4 py-6 md:px-8 lg:py-12 space-y-8 print:space-y-0 print:p-0 relative">
       {/* Decorative Background Elements (No print) */}
       <div className="print:hidden absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-50/50 via-white to-white pointer-events-none" />
-      
+
       {/* NO-PRINT SECTION: Controls and Form */}
       <div className="print:hidden space-y-8 max-w-6xl mx-auto">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -464,19 +462,18 @@ export default function EnquiryReportClient() {
               <h2 className="text-xl font-semibold text-gray-900">Select Report Type</h2>
               <p className="text-sm text-gray-500">Choose the appropriate report template. Switching will reset the current form data.</p>
             </div>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div
-                className={`group relative p-6 rounded-2xl border transition-all duration-300 cursor-pointer overflow-hidden ${
-                  reportType === "combined"
+                className={`group relative p-6 rounded-2xl border transition-all duration-300 cursor-pointer overflow-hidden ${reportType === "combined"
                     ? "border-indigo-500 ring-1 ring-indigo-500 bg-indigo-50/30 shadow-md"
                     : "border-gray-200 bg-white hover:border-indigo-300 hover:shadow-sm"
-                }`}
+                  }`}
                 onClick={() => handleReportTypeChange("combined")}
               >
                 {/* Background accent */}
                 <div className={`absolute top-0 right-0 w-32 h-32 bg-indigo-50 rounded-full blur-2xl -mr-16 -mt-16 transition-opacity ${reportType === "combined" ? "opacity-100" : "opacity-0 group-hover:opacity-50"}`} />
-                
+
                 {reportType === "combined" && (
                   <div className="absolute top-4 right-4 z-10">
                     <CheckCircle2 className="w-6 h-6 text-indigo-600 drop-shadow-sm" />
@@ -484,11 +481,10 @@ export default function EnquiryReportClient() {
                 )}
                 <div className="flex items-start gap-5 relative z-10">
                   <div
-                    className={`p-3.5 rounded-xl transition-colors shadow-sm ${
-                      reportType === "combined"
+                    className={`p-3.5 rounded-xl transition-colors shadow-sm ${reportType === "combined"
                         ? "bg-indigo-600 text-white"
                         : "bg-gray-100 text-gray-600 group-hover:bg-indigo-50 group-hover:text-indigo-600"
-                    }`}
+                      }`}
                   >
                     <FileText className="h-6 w-6" />
                   </div>
@@ -504,15 +500,14 @@ export default function EnquiryReportClient() {
               </div>
 
               <div
-                className={`group relative p-6 rounded-2xl border transition-all duration-300 cursor-pointer overflow-hidden ${
-                  reportType === "residence"
+                className={`group relative p-6 rounded-2xl border transition-all duration-300 cursor-pointer overflow-hidden ${reportType === "residence"
                     ? "border-indigo-500 ring-1 ring-indigo-500 bg-indigo-50/30 shadow-md"
                     : "border-gray-200 bg-white hover:border-indigo-300 hover:shadow-sm"
-                }`}
+                  }`}
                 onClick={() => handleReportTypeChange("residence")}
               >
                 <div className={`absolute top-0 right-0 w-32 h-32 bg-indigo-50 rounded-full blur-2xl -mr-16 -mt-16 transition-opacity ${reportType === "residence" ? "opacity-100" : "opacity-0 group-hover:opacity-50"}`} />
-                
+
                 {reportType === "residence" && (
                   <div className="absolute top-4 right-4 z-10">
                     <CheckCircle2 className="w-6 h-6 text-indigo-600 drop-shadow-sm" />
@@ -520,11 +515,10 @@ export default function EnquiryReportClient() {
                 )}
                 <div className="flex items-start gap-5 relative z-10">
                   <div
-                    className={`p-3.5 rounded-xl transition-colors shadow-sm ${
-                      reportType === "residence"
+                    className={`p-3.5 rounded-xl transition-colors shadow-sm ${reportType === "residence"
                         ? "bg-indigo-600 text-white"
                         : "bg-gray-100 text-gray-600 group-hover:bg-indigo-50 group-hover:text-indigo-600"
-                    }`}
+                      }`}
                   >
                     <Home className="h-6 w-6" />
                   </div>
@@ -583,10 +577,10 @@ export default function EnquiryReportClient() {
           <div className="space-y-6 animate-in fade-in-50 slide-in-from-bottom-4 duration-500">
             <Form {...form}>
               <form onSubmit={form.handleSubmit(handleSaveReport)} className="space-y-6">
-              
+
                 {/* Form Sections Grid Wrapper */}
                 <div className="grid grid-cols-1 gap-6">
-                
+
                   {/* SECTION: Subject Details */}
                   <Card className="border border-gray-200 shadow-sm overflow-hidden">
                     <div className="bg-gray-50/80 px-6 py-4 border-b border-gray-100 flex items-center gap-3">

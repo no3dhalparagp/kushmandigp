@@ -19,7 +19,7 @@ export async function uploadNITDocument(
     await db.notice.create({
       data: {
         title: `${newnitdetails.memoNumber}/${gpcode}/${newnitdetails.memoDate.getFullYear()}`,
-        description: "Dhalpara Gram Panchayat",
+        description: "Kushmandi Gram Panchayat",
         department: "P&rd",
         type: "Tender",
         reference: `${newnitdetails.memoNumber}/${gpcode}/${newnitdetails.memoDate.getFullYear()}`,

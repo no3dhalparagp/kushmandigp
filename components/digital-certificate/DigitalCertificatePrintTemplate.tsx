@@ -182,7 +182,7 @@ export const DigitalCertificatePrintTemplate = forwardRef<HTMLDivElement, PrintT
               Office of the Sub-Registrar of Births & Deaths
             </h2>
             <h1 className="text-[17px] font-extrabold uppercase tracking-wide text-black">
-              No. 3 Dhalpara Gram Panchayat
+              No. 3 Kushmandi Gram Panchayat
             </h1>
             <p className="text-[11.5px] font-semibold text-black">
               P.O. – Trimohini, Block – Hili, District – Dakshin Dinajpur, West Bengal, PIN – 733126
@@ -212,7 +212,7 @@ export const DigitalCertificatePrintTemplate = forwardRef<HTMLDivElement, PrintT
           <div className="mb-2 space-y-0.5 text-[12px] text-black">
             <p className="font-bold">To</p>
             <p className="font-bold">The Sub-Registrar of Births & Deaths</p>
-            <p>No. 3 Dhalpara Gram Panchayat</p>
+            <p>No. 3 Kushmandi Gram Panchayat</p>
             <p>P.O. Trimohini, Block – Hili</p>
             <p>District – Dakshin Dinajpur, West Bengal</p>
           </div>
@@ -438,12 +438,12 @@ export const DigitalCertificatePrintTemplate = forwardRef<HTMLDivElement, PrintT
                 I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief. I understand that if any information is found to be false or incorrect, my application is liable to be rejected.
               </p>
               <p className="mb-2 indent-6">
-                I therefore request the Sub-Registrar of Births & Deaths, No. 3 Dhalpara Gram Panchayat, to kindly verify the records maintained in your office and issue the Digital {certTypeLabel} Certificate.
+                I therefore request the Sub-Registrar of Births & Deaths, No. 3 Kushmandi Gram Panchayat, to kindly verify the records maintained in your office and issue the Digital {certTypeLabel} Certificate.
               </p>
 
               <div className="grid grid-cols-3 gap-2 pt-1.5 border-t border-dashed border-gray-400 items-end">
                 <div>
-                  <p><span className="font-bold">Place:</span> {data.declarationPlace || "Dhalpara"}</p>
+                  <p><span className="font-bold">Place:</span> {data.declarationPlace || "Kushmandi"}</p>
                 </div>
                 <div className="text-center">
                   <p><span className="font-bold">Date:</span> {formattedDeclarationDate}</p>

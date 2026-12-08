@@ -25,7 +25,7 @@ export function DeathCertificateForm() {
                     id: "DC001",
                     name: "Rajesh Kumar",
                     dateOfDeath: "2023-12-15",
-                    placeOfDeath: "Village Dhalpara",
+                    placeOfDeath: "Village Kushmandi",
                     causeOfDeath: "Natural causes",
                     registrationNumber: "DC/2023/001",
                     status: "Verified",

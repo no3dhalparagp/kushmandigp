@@ -3,7 +3,7 @@ import { ChevronLeft } from "lucide-react";
 import { StreetLightForm } from "@/components/street-lights/StreetLightForm";
 
 export const metadata = {
-  title: "Add Street Light | Dhalpara GP",
+  title: "Add Street Light | Kushmandi GP",
   description: "Record a new street light with GPS, photograph, and specification details.",
 };
 

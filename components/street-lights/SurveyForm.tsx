@@ -359,10 +359,9 @@ export function SurveyForm() {
         );
 
         toast.success(
-          `⚡ ${
-            type === "light"
-              ? "Light"
-              : "Pole"
+          `⚡ ${type === "light"
+            ? "Light"
+            : "Pole"
           } photo saved (${Math.round(
             file.size / 1024
           )} KB)`
@@ -497,7 +496,7 @@ export function SurveyForm() {
 
           throw new Error(
             errorData.error ||
-              "Failed to save street light"
+            "Failed to save street light"
           );
         }
 
@@ -512,7 +511,7 @@ export function SurveyForm() {
 
         if (
           typeof navigator !==
-            "undefined" &&
+          "undefined" &&
           navigator.vibrate
         ) {
           navigator.vibrate(50);
@@ -849,10 +848,9 @@ export function SurveyForm() {
                       disabled={mouzasLoading}
                       className={`
                         w-full h-auto p-3 rounded-xl border transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-orange-500/30 flex items-center justify-between
-                        ${
-                          currentSelected
-                            ? "border-emerald-300 bg-emerald-50/70 dark:border-emerald-800 dark:bg-emerald-950/20"
-                            : "border-border bg-background hover:border-orange-300 hover:bg-orange-50/30 dark:hover:bg-orange-950/20"
+                        ${currentSelected
+                          ? "border-emerald-300 bg-emerald-50/70 dark:border-emerald-800 dark:bg-emerald-950/20"
+                          : "border-border bg-background hover:border-orange-300 hover:bg-orange-50/30 dark:hover:bg-orange-950/20"
                         }
                       `}
                     >
@@ -860,10 +858,9 @@ export function SurveyForm() {
                         <div
                           className={`
                             shrink-0 w-10 h-10 rounded-xl flex items-center justify-center
-                            ${
-                              currentSelected
-                                ? "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/50 dark:text-emerald-300"
-                                : "bg-orange-100 text-orange-600 dark:bg-orange-900/40 dark:text-orange-300"
+                            ${currentSelected
+                              ? "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/50 dark:text-emerald-300"
+                              : "bg-orange-100 text-orange-600 dark:bg-orange-900/40 dark:text-orange-300"
                             }
                           `}
                         >
@@ -900,13 +897,13 @@ export function SurveyForm() {
                       <ChevronsUpDown className="w-4 h-4 text-muted-foreground shrink-0 opacity-50 ml-2" />
                     </button>
                   </PopoverTrigger>
-                  <PopoverContent 
-                    className="w-[calc(100vw-2rem)] sm:w-[var(--radix-popover-trigger-width)] p-0 rounded-xl" 
+                  <PopoverContent
+                    className="w-[calc(100vw-2rem)] sm:w-[var(--radix-popover-trigger-width)] p-0 rounded-xl"
                     align="start"
                   >
                     <Command shouldFilter={false} className="max-h-[60vh] sm:max-h-[350px]">
-                      <CommandInput 
-                        placeholder="Search mouza, sansad, or code..." 
+                      <CommandInput
+                        placeholder="Search mouza, sansad, or code..."
                         value={mouzaSearch}
                         onValueChange={setMouzaSearch}
                         className="h-12 sm:h-11 border-none focus:ring-0 text-base sm:text-sm"
@@ -916,8 +913,8 @@ export function SurveyForm() {
                           No survey area found.
                         </CommandEmpty>
                         {groupedMouzas.map(([sansad, mouzaList]) => (
-                          <CommandGroup 
-                            key={sansad} 
+                          <CommandGroup
+                            key={sansad}
                             heading={
                               <div className="flex items-center gap-1.5 text-orange-600 dark:text-orange-400">
                                 <MapPin className="w-3.5 h-3.5" />
@@ -949,9 +946,8 @@ export function SurveyForm() {
                               >
                                 <div className="flex items-start gap-3 w-full">
                                   <Check
-                                    className={`mt-0.5 h-4 w-4 shrink-0 transition-opacity ${
-                                      currentSelected?.id === mouza.id ? "opacity-100 text-emerald-600" : "opacity-0"
-                                    }`}
+                                    className={`mt-0.5 h-4 w-4 shrink-0 transition-opacity ${currentSelected?.id === mouza.id ? "opacity-100 text-emerald-600" : "opacity-0"
+                                      }`}
                                   />
                                   <div className="flex flex-col gap-1 flex-1 overflow-hidden">
                                     <span className="font-semibold text-sm text-foreground truncate">{mouza.mouzaName}</span>
@@ -1063,11 +1059,10 @@ export function SurveyForm() {
           space-y-3.5
           shadow-xs
           transition-colors
-          ${
-            watch("latitude") &&
+          ${watch("latitude") &&
             watch("longitude")
-              ? "border-emerald-200 bg-emerald-50/50 dark:border-emerald-900/50 dark:bg-emerald-950/20"
-              : "border-border/70 bg-card"
+            ? "border-emerald-200 bg-emerald-50/50 dark:border-emerald-900/50 dark:bg-emerald-950/20"
+            : "border-border/70 bg-card"
           }
         `}
       >
@@ -1383,7 +1378,7 @@ export function SurveyForm() {
                               .target
                               .value
                           ) ||
-                            undefined
+                          undefined
                         )
                       }
                       className="h-10 text-sm"
@@ -1587,7 +1582,7 @@ export function SurveyForm() {
                 {...register(
                   "roadName"
                 )}
-                placeholder="e.g. Dhalpara-Lalpur Main Road"
+                placeholder="e.g. Kushmandi-Lalpur Main Road"
                 className="h-10 text-sm"
               />
 

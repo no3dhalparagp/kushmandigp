@@ -27,7 +27,7 @@ export default async function TubewellRegisterPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         <PageHeader
           title="Tubewell Register"
-          description="Complete register of all tubewell assets in Dhalpara Gram Panchayat. Track by Mouza, condition, and GPS location."
+          description="Complete register of all tubewell assets in Kushmandi Gram Panchayat. Track by Mouza, condition, and GPS location."
           icon="Wrench"
         >
           <div className="flex gap-3 flex-wrap">

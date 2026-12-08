@@ -5,7 +5,7 @@ async function main() {
   const prisma = new PrismaClient();
   const hashedPassword = await bcrypt.hash("admin123", 10);
   const user = await prisma.user.update({
-    where: { email: "admin3@dhalparagp.in" },
+    where: { email: "admin3@Kushmandigp.in" },
     data: {
       password: hashedPassword,
       emailVerified: new Date(),

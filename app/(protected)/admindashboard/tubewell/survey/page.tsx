@@ -3,7 +3,7 @@ import { ChevronLeft, Smartphone } from "lucide-react";
 import { TubewellSurveyForm } from "@/components/tubewells/TubewellSurveyForm";
 
 export const metadata = {
-  title: "Tubewell Field Survey | Dhalpara GP",
+  title: "Tubewell Field Survey | Kushmandi GP",
   description: "Mobile-optimized tubewell survey form for field data collection.",
 };
 

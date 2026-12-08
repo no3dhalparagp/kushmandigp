@@ -74,7 +74,7 @@ export default function OfficeVerificationModal({
       dataEntryOperatorSignature: "Verified by DEO",
       dataEntryOperatorDate: new Date(),
       subRegistrarName: "Sub-Registrar of Births & Deaths",
-      subRegistrarSignature: "Sub-Registrar, Dhalpara GP",
+      subRegistrarSignature: "Sub-Registrar, Kushmandi GP",
       subRegistrarDate: new Date(),
       issuedCertificateUrl: "",
     },
@@ -103,7 +103,7 @@ export default function OfficeVerificationModal({
           ? new Date(application.dataEntryOperatorDate)
           : new Date(),
         subRegistrarName: application.subRegistrarName || "Sub-Registrar of Births & Deaths",
-        subRegistrarSignature: application.subRegistrarSignature || "Sub-Registrar, Dhalpara GP",
+        subRegistrarSignature: application.subRegistrarSignature || "Sub-Registrar, Kushmandi GP",
         subRegistrarDate: application.subRegistrarDate
           ? new Date(application.subRegistrarDate)
           : new Date(),
@@ -180,23 +180,21 @@ export default function OfficeVerificationModal({
               </span>
               <span className="text-muted-foreground mx-1">→</span>
               <span
-                className={`flex items-center gap-1 ${
-                  subRegistrarOrder === "UNDER_ENQUIRY"
+                className={`flex items-center gap-1 ${subRegistrarOrder === "UNDER_ENQUIRY"
                     ? "text-amber-600 font-bold"
                     : "text-muted-foreground"
-                }`}
+                  }`}
               >
                 <Clock className="w-4 h-4" /> Under Enquiry
               </span>
               <span className="text-muted-foreground mx-1">→</span>
               <span
-                className={`flex items-center gap-1 ${
-                  subRegistrarOrder === "APPROVED"
+                className={`flex items-center gap-1 ${subRegistrarOrder === "APPROVED"
                     ? "text-green-600 font-bold"
                     : subRegistrarOrder === "REJECTED"
-                    ? "text-red-600 font-bold"
-                    : "text-muted-foreground"
-                }`}
+                      ? "text-red-600 font-bold"
+                      : "text-muted-foreground"
+                  }`}
               >
                 {subRegistrarOrder === "APPROVED" ? (
                   <CheckCircle2 className="w-4 h-4" />
@@ -206,8 +204,8 @@ export default function OfficeVerificationModal({
                 {subRegistrarOrder === "APPROVED"
                   ? "Approved"
                   : subRegistrarOrder === "REJECTED"
-                  ? "Rejected"
-                  : "Decision Pending"}
+                    ? "Rejected"
+                    : "Decision Pending"}
               </span>
             </div>
             {subRegistrarOrder === "APPROVED" && issuedPdfUrl && (
@@ -466,11 +464,10 @@ export default function OfficeVerificationModal({
               >
                 <Label
                   htmlFor="order-enquiry"
-                  className={`flex items-center gap-2 p-3 border-2 rounded-lg cursor-pointer transition-all ${
-                    subRegistrarOrder === "UNDER_ENQUIRY"
+                  className={`flex items-center gap-2 p-3 border-2 rounded-lg cursor-pointer transition-all ${subRegistrarOrder === "UNDER_ENQUIRY"
                       ? "border-amber-500 bg-amber-50 text-amber-900 font-bold"
                       : "border-border hover:bg-muted/20"
-                  }`}
+                    }`}
                 >
                   <RadioGroupItem value="UNDER_ENQUIRY" id="order-enquiry" />
                   <Clock className="w-4 h-4 text-amber-600" />
@@ -478,11 +475,10 @@ export default function OfficeVerificationModal({
                 </Label>
                 <Label
                   htmlFor="order-approve"
-                  className={`flex items-center gap-2 p-3 border-2 rounded-lg cursor-pointer transition-all ${
-                    subRegistrarOrder === "APPROVED"
+                  className={`flex items-center gap-2 p-3 border-2 rounded-lg cursor-pointer transition-all ${subRegistrarOrder === "APPROVED"
                       ? "border-green-600 bg-green-50 text-green-950 font-bold"
                       : "border-border hover:bg-muted/20"
-                  }`}
+                    }`}
                 >
                   <RadioGroupItem value="APPROVED" id="order-approve" />
                   <CheckCircle2 className="w-4 h-4 text-green-600" />
@@ -490,11 +486,10 @@ export default function OfficeVerificationModal({
                 </Label>
                 <Label
                   htmlFor="order-reject"
-                  className={`flex items-center gap-2 p-3 border-2 rounded-lg cursor-pointer transition-all ${
-                    subRegistrarOrder === "REJECTED"
+                  className={`flex items-center gap-2 p-3 border-2 rounded-lg cursor-pointer transition-all ${subRegistrarOrder === "REJECTED"
                       ? "border-red-600 bg-red-50 text-red-950 font-bold"
                       : "border-border hover:bg-muted/20"
-                  }`}
+                    }`}
                 >
                   <RadioGroupItem value="REJECTED" id="order-reject" />
                   <XCircle className="w-4 h-4 text-red-600" />

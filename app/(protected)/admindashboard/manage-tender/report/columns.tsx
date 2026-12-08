@@ -37,7 +37,7 @@ export const columns: CustomColumnDef<workdetailstype>[] = [
     id: "gp",
     header: "GP",
     label: "GP",
-    cell: () => "DHALPARA",
+    cell: () => "Kushmandi",
   },
   {
     id: "schemeType",

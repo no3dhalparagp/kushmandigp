@@ -9,19 +9,19 @@ interface adminhomelayoutprops {
   publishwork: React.ReactNode;
   retender: React.ReactNode;
   warishapp: React.ReactNode;
-  
+
   livedashboard: React.ReactNode;
-  holidaycalendar: React.ReactNode;
+
   noticepopup: React.ReactNode;
   livecharts: React.ReactNode;
 }
 
 export default function Adminhomelayoutprops({
- 
+
   children,
-  
+
   livedashboard,
-  holidaycalendar,
+
   noticepopup,
   livecharts,
 }: adminhomelayoutprops) {
@@ -35,17 +35,17 @@ export default function Adminhomelayoutprops({
         {children}
       </div>
 
-      
 
-      
+
+
 
       {/* Charts Section */}
       <div className="w-full">
         {livecharts}
       </div>
 
-      {/* Holiday Calendar Slot */}
-      {holidaycalendar}
+
+
     </div>
   );
 }

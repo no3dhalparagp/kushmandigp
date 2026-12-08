@@ -69,8 +69,8 @@ export default function ViewQuotationsPage() {
       try {
         setDownloadingId(q.id);
         const pdf = await generateNiqPdf({
-          gpName: "No. 3 Dhalpara Gram Panchayat",
-          gpAddress: "P.O. Dhalpara, Dist. Dakshin Dinajpur",
+          gpName: "No. 3 Kushmandi Gram Panchayat",
+          gpAddress: "P.O. Kushmandi, Dist. Dakshin Dinajpur",
           nitNo: q.nitNo,
           nitDate: format(q.nitDate, "dd/MM/yyyy"),
           workName: q.workName,

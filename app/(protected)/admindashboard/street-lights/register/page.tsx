@@ -4,8 +4,8 @@ import { Button } from "@/components/ui/button";
 import { StreetLightTable } from "@/components/street-lights/StreetLightTable";
 
 export const metadata = {
-  title: "Street Light Register | Dhalpara GP",
-  description: "Complete register of all street lights in Dhalpara Gram Panchayat.",
+  title: "Street Light Register | Kushmandi GP",
+  description: "Complete register of all street lights in Kushmandi Gram Panchayat.",
 };
 
 export default function StreetLightRegisterPage() {

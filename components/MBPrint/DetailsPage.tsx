@@ -168,7 +168,7 @@ export const DetailsPage: React.FC<DetailsPageProps> = ({
               <DetailRow label="4. Fund" value={fund} />
               <DetailRow
                 label="5. Executive Agency"
-                value="Prodhan No.- 3 Dhalpara Gram Panchayat"
+                value="Prodhan No.- 3 Kushmandi Gram Panchayat"
               />
               <DetailRow label="6. Concerned Upasamity" value="" />
               <DetailRow

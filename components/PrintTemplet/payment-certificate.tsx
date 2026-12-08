@@ -32,15 +32,13 @@ export default function PaymentCertificate({
       const workname =
         paymentdetails.ApprovedActionPlanDetails.activityDescription;
       const estimage = paymentdetails.finalEstimateAmount.toFixed(2);
-      const nitmemono = `${
-        paymentdetails.nitDetails.memoNumber
-      }/${gpcode}/${paymentdetails.nitDetails.memoDate.getFullYear()}`;
+      const nitmemono = `${paymentdetails.nitDetails.memoNumber
+        }/${gpcode}/${paymentdetails.nitDetails.memoDate.getFullYear()}`;
       const nitdate = formatDate(paymentdetails.nitDetails.memoDate);
       const workslno = paymentdetails.workslno;
 
-      const workorderno = `${
-        paymentdetails.AwardofContract?.workodermenonumber
-      }/${gpcode}/${paymentdetails.AwardofContract?.workordeermemodate.getFullYear()}`;
+      const workorderno = `${paymentdetails.AwardofContract?.workodermenonumber
+        }/${gpcode}/${paymentdetails.AwardofContract?.workordeermemodate.getFullYear()}`;
 
       const workorderdate = paymentdetails.AwardofContract?.workordeermemodate
         ? formatDate(paymentdetails.AwardofContract?.workordeermemodate)
@@ -48,17 +46,14 @@ export default function PaymentCertificate({
 
       const inputs = [
         {
-          agencydetails: `PAYMENT CERTIFICATE ISSUED TO ${
-            agencyDetails?.agencyType === "FARM"
-              ? `${agencyDetails?.name}${
-                  agencyDetails?.proprietorName
-                    ? ` (${agencyDetails.proprietorName})`
-                    : ""
-                }`
-              : `${agencyDetails?.name}`
-          }, ${
-            agencyDetails?.contactDetails?.toUpperCase() || "N/A"
-          } BY THE PRADHAN OF NO 3 DHALPARA GRAM PANCHAYAT`,
+          agencydetails: `PAYMENT CERTIFICATE ISSUED TO ${agencyDetails?.agencyType === "FARM"
+            ? `${agencyDetails?.name}${agencyDetails?.proprietorName
+              ? ` (${agencyDetails.proprietorName})`
+              : ""
+            }`
+            : `${agencyDetails?.name}`
+            }, ${agencyDetails?.contactDetails?.toUpperCase() || "N/A"
+            } BY THE PRADHAN OF No 4 Kushmandi GRAM PANCHAYAT`,
           pan: agencyDetails?.pan || "N/A",
           gst: agencyDetails?.gst || "N/A",
           nitref: `${nitmemono} , Date -${nitdate} Work Sl no ${workslno}, Work Order Memo no. ${workorderno} Dated : ${workorderdate}`,
@@ -79,10 +74,10 @@ export default function PaymentCertificate({
               index === 0
                 ? "1st"
                 : index === 1
-                ? "2nd"
-                : index === 2
-                ? "3rd"
-                : `${index + 1}th`;
+                  ? "2nd"
+                  : index === 2
+                    ? "3rd"
+                    : `${index + 1}th`;
 
             const billTypeText =
               item.billType === "Final Bill"
@@ -97,16 +92,15 @@ export default function PaymentCertificate({
               billTypeText,
               item.lessIncomeTax?.incomeTaaxAmount?.toFixed(2) || "0.00",
               item.lessLabourWelfareCess?.labourWelfarecessAmt?.toFixed(2) ||
-                "0.00",
+              "0.00",
               item.lessTdsCgst?.tdscgstAmt.toFixed(2) || "0.00",
               item.lessTdsSgst?.tdsSgstAmt.toFixed(2) || "0.00",
               item.securityDeposit?.securityDepositAmt?.toFixed(2) || "0.00",
               totalDeduction.toFixed(2),
               netAmount,
-              `${item.gpmsVoucherNumber} & ${
-                item.eGramVoucherDate
-                  ? formatDate(item.eGramVoucherDate)
-                  : "N/A"
+              `${item.gpmsVoucherNumber} & ${item.eGramVoucherDate
+                ? formatDate(item.eGramVoucherDate)
+                : "N/A"
               }`,
               fundtype || "N/A",
             ];

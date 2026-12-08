@@ -133,10 +133,10 @@ async function generateNocPdf(noc: IssuedNOC) {
   doc.setFontSize(9);
   doc.text("OFFICE OF THE PRADHAN", pw / 2, headerY, { align: "center" });
 
-  // "No. 3 Dhalpara Gram Panchayat" — large & bold
+  // "No. 3 Kushmandi Gram Panchayat" — large & bold
   doc.setFont("times", "bold");
   doc.setFontSize(18);
-  doc.text("No. 3 Dhalpara Gram Panchayat", pw / 2, headerY + 8, { align: "center" });
+  doc.text("No. 3 Kushmandi Gram Panchayat", pw / 2, headerY + 8, { align: "center" });
 
   // Address line
   doc.setFont("times", "normal");
@@ -346,7 +346,7 @@ async function generateNocPdf(noc: IssuedNOC) {
 
   // ─── QR CODE ─────────────────────────────────────────────────
   const encodedNoc = typeof btoa === "function" ? btoa(noc.nocNo) : Buffer.from(noc.nocNo).toString("base64");
-  const verifyUrl = `https://www.dhalparagp.in/verify?token=${encodedNoc}`;
+  const verifyUrl = `https://www.Kushmandigp.in/verify?token=${encodedNoc}`;
   const qr = await QRCode.toDataURL(verifyUrl, { margin: 1, width: 120 });
   const qrSize = 26;
   const qrX = ml;

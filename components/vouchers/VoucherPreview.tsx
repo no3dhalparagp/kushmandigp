@@ -49,7 +49,7 @@ export const VoucherPreview = ({ voucher }: VoucherPreviewProps) => {
                 <div className="flex justify-between items-start mb-8">
                     <div className="flex-1 flex flex-col items-center ml-[120px]">
                         <h1 className="text-[17px] uppercase tracking-wide">{voucher.voucherType || 'CREDIT'} VOUCHER</h1>
-                        <h2 className="text-[15px] font-bold">DHALPARA GRAM PANCHAYAT</h2>
+                        <h2 className="text-[15px] font-bold">Kushmandi GRAM PANCHAYAT</h2>
                         <h3 className="text-[13px] font-bold">DAKSHIN DINAJPUR, HILI, DHALPA</h3>
                     </div>
                     <div className="w-[120px] flex justify-end">

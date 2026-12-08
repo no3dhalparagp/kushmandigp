@@ -146,7 +146,7 @@ export default function LoginForm() {
                 src="/images/logo.png"
                 width={100}
                 height={35}
-                alt="Dhalpara Gram Panchayat Logo"
+                alt="Kushmandi Gram Panchayat Logo"
                 className="object-contain"
                 priority
               />

@@ -5,7 +5,7 @@ import { StreetLightDashboard } from "@/components/street-lights/StreetLightDash
 import { StreetLightTable } from "@/components/street-lights/StreetLightTable";
 
 export const metadata = {
-  title: "Street Light Register | Dhalpara Gram Panchayat",
+  title: "Street Light Register | Kushmandi Gram Panchayat",
   description: "Digital asset register for all street lights organized Mouza-wise with GPS, photographs, and complaint management.",
 };
 
@@ -24,7 +24,7 @@ export default function StreetLightPage() {
             </h1>
             <p className="text-sm font-medium text-muted-foreground mt-1 flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              Dhalpara GP — Digital Asset Register
+              Kushmandi GP — Digital Asset Register
             </p>
           </div>
         </div>

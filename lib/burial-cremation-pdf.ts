@@ -189,7 +189,7 @@ export async function generateBurialCremationCertificatePDF(
   // QR Code & Signature Section
   const baseOrigin =
     originUrl ||
-    (typeof window !== "undefined" ? window.location.origin : "https://dhalparagp.in");
+    (typeof window !== "undefined" ? window.location.origin : "https://Kushmandigp.in");
   const verifyUrl = `${baseOrigin}/verify-burial-cremation?code=${encodeURIComponent(
     cert.verificationCode
   )}`;
@@ -277,7 +277,7 @@ export function exportBurialCremationReportToPDF(params: {
   const pageWidth = doc.internal.pageSize.getWidth();
   doc.setFont("times", "bold");
   doc.setFontSize(14);
-  doc.text("NO. 3 DHALPARA GRAM PANCHAYAT", pageWidth / 2, 34, { align: "center" });
+  doc.text("NO. 3 Kushmandi GRAM PANCHAYAT", pageWidth / 2, 34, { align: "center" });
   doc.setFontSize(11);
   doc.text(params.title, pageWidth / 2, 52, { align: "center" });
 

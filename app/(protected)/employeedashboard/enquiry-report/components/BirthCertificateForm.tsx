@@ -30,9 +30,9 @@ export function BirthCertificateForm() {
   const handleSearch = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!searchValue.trim()) return;
-    
+
     setIsSearching(true);
-    
+
     // Simulate API call
     setTimeout(() => {
       setSearchResults([
@@ -42,7 +42,7 @@ export function BirthCertificateForm() {
           fatherName: "Rajesh Kumar",
           motherName: "Sunita Devi",
           dateOfBirth: "1995-03-15",
-          placeOfBirth: "Village Dhalpara",
+          placeOfBirth: "Village Kushmandi",
           registrationNumber: "BC/2023/001",
           status: "Verified",
           issueDate: "2023-04-20"
@@ -104,7 +104,7 @@ export function BirthCertificateForm() {
                   </SelectContent>
                 </Select>
               </div>
-              
+
               <div>
                 <Label htmlFor="searchValue">Search Value</Label>
                 <Input
@@ -113,14 +113,14 @@ export function BirthCertificateForm() {
                   onChange={(e) => setSearchValue(e.target.value)}
                   placeholder={
                     searchType === "name" ? "Enter full name" :
-                    searchType === "registration" ? "Enter registration number" :
-                    searchType === "father" ? "Enter father's name" :
-                    "Enter date (YYYY-MM-DD)"
+                      searchType === "registration" ? "Enter registration number" :
+                        searchType === "father" ? "Enter father's name" :
+                          "Enter date (YYYY-MM-DD)"
                   }
                   type={searchType === "date" ? "date" : "text"}
                 />
               </div>
-              
+
               <div className="flex items-end">
                 <Button type="submit" disabled={isSearching || !searchValue.trim()} className="w-full">
                   {isSearching ? (
@@ -181,9 +181,8 @@ export function BirthCertificateForm() {
                     </div>
                     <div>
                       <Label className="text-sm font-medium text-gray-600">Status</Label>
-                      <span className={`px-2 py-1 rounded-full text-xs font-medium ${
-                        result.status === "Verified" ? "bg-green-100 text-green-800" : "bg-yellow-100 text-yellow-800"
-                      }`}>
+                      <span className={`px-2 py-1 rounded-full text-xs font-medium ${result.status === "Verified" ? "bg-green-100 text-green-800" : "bg-yellow-100 text-yellow-800"
+                        }`}>
                         {result.status}
                       </span>
                     </div>
@@ -192,7 +191,7 @@ export function BirthCertificateForm() {
                       <p>{result.issueDate}</p>
                     </div>
                   </div>
-                  
+
                   <div className="mt-4 pt-4 border-t">
                     <div className="flex gap-2">
                       <Button variant="outline" size="sm">
@@ -225,97 +224,97 @@ export function BirthCertificateForm() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
                 <Label htmlFor="applicantName">Applicant Name</Label>
-                <Input 
-                  id="applicantName" 
+                <Input
+                  id="applicantName"
                   value={formData.applicantName}
                   onChange={(e) => handleInputChange("applicantName", e.target.value)}
-                  placeholder="Enter applicant's full name" 
+                  placeholder="Enter applicant's full name"
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="applicantPhone">Phone Number</Label>
-                <Input 
-                  id="applicantPhone" 
+                <Input
+                  id="applicantPhone"
                   value={formData.applicantPhone}
                   onChange={(e) => handleInputChange("applicantPhone", e.target.value)}
-                  placeholder="Enter phone number" 
-                  type="tel" 
+                  placeholder="Enter phone number"
+                  type="tel"
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="childName">Child&apos;s Name</Label>
-                <Input 
-                  id="childName" 
+                <Input
+                  id="childName"
                   value={formData.childName}
                   onChange={(e) => handleInputChange("childName", e.target.value)}
-                  placeholder="Enter child's full name" 
+                  placeholder="Enter child's full name"
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="dateOfBirth">Date of Birth</Label>
-                <Input 
-                  id="dateOfBirth" 
+                <Input
+                  id="dateOfBirth"
                   value={formData.dateOfBirth}
                   onChange={(e) => handleInputChange("dateOfBirth", e.target.value)}
-                  type="date" 
+                  type="date"
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="fatherName">Father&apos;s Name</Label>
-                <Input 
-                  id="fatherName" 
+                <Input
+                  id="fatherName"
                   value={formData.fatherName}
                   onChange={(e) => handleInputChange("fatherName", e.target.value)}
-                  placeholder="Enter father's full name" 
+                  placeholder="Enter father's full name"
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="motherName">Mother&apos;s Name</Label>
-                <Input 
-                  id="motherName" 
+                <Input
+                  id="motherName"
                   value={formData.motherName}
                   onChange={(e) => handleInputChange("motherName", e.target.value)}
-                  placeholder="Enter mother's full name" 
+                  placeholder="Enter mother's full name"
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="placeOfBirth">Place of Birth</Label>
-                <Input 
-                  id="placeOfBirth" 
+                <Input
+                  id="placeOfBirth"
                   value={formData.placeOfBirth}
                   onChange={(e) => handleInputChange("placeOfBirth", e.target.value)}
-                  placeholder="Enter place of birth" 
+                  placeholder="Enter place of birth"
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="registrationNumber">Registration Number</Label>
-                <Input 
-                  id="registrationNumber" 
+                <Input
+                  id="registrationNumber"
                   value={formData.registrationNumber}
                   onChange={(e) => handleInputChange("registrationNumber", e.target.value)}
-                  placeholder="Enter registration number if available" 
+                  placeholder="Enter registration number if available"
                 />
               </div>
             </div>
-            
+
             <div>
               <Label htmlFor="verificationNotes">Verification Notes</Label>
-              <Textarea 
-                id="verificationNotes" 
+              <Textarea
+                id="verificationNotes"
                 value={formData.verificationNotes}
                 onChange={(e) => handleInputChange("verificationNotes", e.target.value)}
                 placeholder="Enter any additional verification notes or findings"
                 rows={4}
               />
             </div>
-            
+
             <div className="flex gap-4">
               <Button type="submit" className="flex-1">
                 Submit Verification Report

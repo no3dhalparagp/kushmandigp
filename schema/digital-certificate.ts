@@ -109,7 +109,7 @@ export const digitalCertificateApplicationSchema = z
     docChildAadhaarPublicId: z.string().optional().nullable(),
 
     // Section D: Declaration
-    declarationPlace: z.string().default("Dhalpara"),
+    declarationPlace: z.string().default("Kushmandi"),
     declarationDate: z.coerce.date().default(() => new Date()),
     applicantSignatureName: z.string().optional().nullable(),
     declarationAgreed: z.boolean().refine((val) => val === true, {

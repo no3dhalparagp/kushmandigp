@@ -10,7 +10,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { ReactTanstankQuery } from "@/components/ReactTanstankQuery";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { AdSenseProvider } from "@/components/adsense-provider";
- 
+
 import { cn } from "@/lib/utils";
 import { fontSans } from "@/lib/fonts";
 import IndianClock from "@/components/IndianClock";
@@ -27,18 +27,18 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.dhalparagp.in"),
+  metadataBase: new URL("https://www.Kushmandigp.in"),
   title: {
-    default: "Dhalpara Gram Panchayat | Official Website",
-    template: "%s | Dhalpara Gram Panchayat",
+    default: "Kushmandi Gram Panchayat | Official Website",
+    template: "%s | Kushmandi Gram Panchayat",
   },
   description:
-    "Official website of Dhalpara Gram Panchayat, Hili Subdivision, Dakshin Dinajpur, West Bengal. Access government services, rural development programs, and panchayat information.",
+    "Official website of Kushmandi Gram Panchayat, Hili Subdivision, Dakshin Dinajpur, West Bengal. Access government services, rural development programs, and panchayat information.",
   generator: "Next.js",
-  applicationName: "Dhalpara Gram Panchayat Portal",
+  applicationName: "Kushmandi Gram Panchayat Portal",
   referrer: "origin-when-cross-origin",
   keywords: [
-    "Dhalpara Gram Panchayat",
+    "Kushmandi Gram Panchayat",
     "West Bengal Government",
     "Rural Development India",
     "Panchayati Raj Services",
@@ -53,15 +53,15 @@ export const metadata: Metadata = {
   ],
   authors: [
     {
-      name: "Dhalpara Gram Panchayat",
-      url: "https://www.dhalparagp.in",
+      name: "Kushmandi Gram Panchayat",
+      url: "https://www.Kushmandigp.in",
     },
     {
       name: "Government of West Bengal",
       url: "https://www.wb.gov.in",
     },
   ],
-  creator: "Dhalpara Gram Panchayat",
+  creator: "Kushmandi Gram Panchayat",
   publisher: "Panchayati Raj Department, Government of West Bengal",
   formatDetection: {
     email: true,
@@ -71,17 +71,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    siteName: "Dhalpara Gram Panchayat",
-    url: "https://www.dhalparagp.in",
-    title: "Dhalpara Gram Panchayat | Official Portal",
+    siteName: "Kushmandi Gram Panchayat",
+    url: "https://www.Kushmandigp.in",
+    title: "Kushmandi Gram Panchayat | Official Portal",
     description:
-      "Access government services, development programs, and official information from Dhalpara Gram Panchayat, West Bengal",
+      "Access government services, development programs, and official information from Kushmandi Gram Panchayat, West Bengal",
     images: [
       {
         url: "https://res.cloudinary.com/dqkmkxgdo/image/upload/v1694944115/heroImage/heroImage_gctqcl.jpg",
         width: 1200,
         height: 630,
-        alt: "Dhalpara Gram Panchayat Office Building",
+        alt: "Kushmandi Gram Panchayat Office Building",
       },
       {
         url: "/og-images/community-center.jpg",
@@ -93,10 +93,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dhalpara Gram Panchayat | स्थानीय सरकार सेवाएँ",
+    title: "Kushmandi Gram Panchayat | स्थानीय सरकार सेवाएँ",
     description:
-      "Official Twitter portal for Dhalpara Gram Panchayat services and updates",
-    creator: "@DhalparaGP",
+      "Official Twitter portal for Kushmandi Gram Panchayat services and updates",
+    creator: "@KushmandiGP",
     site: "@WBGovernment",
     images: ["/social-banners/twitter-banner.jpg"],
   },
@@ -134,16 +134,16 @@ export const metadata: Metadata = {
   category: "Government",
   classification: "Gram Panchayat Website",
   alternates: {
-    canonical: "https://www.dhalparagp.in",
+    canonical: "https://www.Kushmandigp.in",
     languages: {
-      en: "https://www.dhalparagp.in/en",
-      bn: "https://www.dhalparagp.in/bn",
-      hi: "https://www.dhalparagp.in/hi",
+      en: "https://www.Kushmandigp.in/en",
+      bn: "https://www.Kushmandigp.in/bn",
+      hi: "https://www.Kushmandigp.in/hi",
     },
   },
   appleWebApp: {
     capable: true,
-    title: "Dhalpara GP",
+    title: "Kushmandi GP",
     statusBarStyle: "black-translucent",
   },
   other: {
@@ -151,12 +151,12 @@ export const metadata: Metadata = {
     "geo.placename": "Dakshin Dinajpur",
     "geo.position": "25.3755° N; 88.7742° E",
     "revisit-after": "7 days",
-    copyright: "Copyright © 2024 Dhalpara Gram Panchayat",
-    "og:email": "contact@dhalparagp.in",
+    copyright: "Copyright © 2024 Kushmandi Gram Panchayat",
+    "og:email": "contact@Kushmandigp.in",
     "og:phone_number": "+91 12345 67890",
     "fb:app_id": "YOUR_FACEBOOK_APP_ID",
-    "twitter:site": "@DhalparaGP",
-    "DC.title": "Dhalpara Gram Panchayat Portal",
+    "twitter:site": "@KushmandiGP",
+    "DC.title": "Kushmandi Gram Panchayat Portal",
     "apple-mobile-web-app-status-bar-style": "black-translucent",
     "msapplication-TileColor": "#F97316",
     "msapplication-config": "/browserconfig.xml",
@@ -170,13 +170,13 @@ type Props = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  name: "Dhalpara Gram Panchayat",
-  url: "https://www.dhalparagp.in",
-  logo: "https://www.dhalparagp.in/logo.png",
-  description: "Official government website of Dhalpara Gram Panchayat",
+  name: "Kushmandi Gram Panchayat",
+  url: "https://www.Kushmandigp.in",
+  logo: "https://www.Kushmandigp.in/logo.png",
+  description: "Official government website of Kushmandi Gram Panchayat",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Dhalpara, Hili Subdivision",
+    streetAddress: "Kushmandi, Hili Subdivision",
     addressLocality: "Dakshin Dinajpur",
     addressRegion: "West Bengal",
     postalCode: "733126",
@@ -186,10 +186,10 @@ const jsonLd = {
     "@type": "ContactPoint",
     telephone: "+91-12345-67890",
     contactType: "customer service",
-    email: "contact@dhalparagp.in",
+    email: "contact@Kushmandigp.in",
     availableLanguage: ["en", "bn", "hi"],
   },
-  sameAs: ["https://facebook.com/DhalparaGP", "https://twitter.com/DhalparaGP"],
+  sameAs: ["https://facebook.com/KushmandiGP", "https://twitter.com/KushmandiGP"],
 };
 
 export default async function RootLayout({ children }: Props) {
@@ -239,7 +239,7 @@ export default async function RootLayout({ children }: Props) {
                   enableAutoAds={true}
                 >
                   <main>
-                    
+
                     {children}
                   </main>
                 </AdSenseProvider>

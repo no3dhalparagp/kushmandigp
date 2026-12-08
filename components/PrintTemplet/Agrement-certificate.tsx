@@ -18,16 +18,13 @@ export const AgrementCertificate = ({ agrement }: { agrement: Agreement }) => {
     setIsGenerating(true);
     setError(null);
     setSuccess(false);
-    const agrementref = `Agreement No.-${
-      agrement.aggrementno
-    }, Dated-${formatDate(agrement.aggrementdate)}`;
+    const agrementref = `Agreement No.-${agrement.aggrementno
+      }, Dated-${formatDate(agrement.aggrementdate)}`;
     const details = `This Contract made on ${formatDate(
       agrement.aggrementdate
-    )}, between the EA, No.3 Dhalpara  Gram Panchayat, Trimohini,PS-Hili, Dist.-D/Dinajpur. of West Bengal,  hereinafter “The First Party” of the one part and  ${
-      agrement.acceptagency.agencydetails.name
-    }, ${
-      agrement.acceptagency.agencydetails.contactDetails
-    } hereinafter “The Second Party” or the “Contractor” of the other part:`;
+    )}, between the EA, No.4 Kushmandi  Gram Panchayat, PS-Kushmandi, Dist.-Dakshin Dinajpur. of West Bengal,  hereinafter “The First Party” of the one part and  ${agrement.acceptagency.agencydetails.name
+      }, ${agrement.acceptagency.agencydetails.contactDetails
+      } hereinafter “The Second Party” or the “Contractor” of the other part:`;
     try {
       const inputs = [
         {

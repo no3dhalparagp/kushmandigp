@@ -38,23 +38,19 @@ const LegalHeirCertificate = (certificateData: WarishApplicationProps) => {
     }
   });
 
-  const body1 = `Certified that late ${certificateData.nameOfDeceased}, ${
-    certificateData.gender === "male"
-      ? "son of"
-      : certificateData.gender === "female" &&
-        certificateData.maritialStatus === "unmarried"
+  const body1 = `Certified that late ${certificateData.nameOfDeceased}, ${certificateData.gender === "male"
+    ? "son of"
+    : certificateData.gender === "female" &&
+      certificateData.maritialStatus === "unmarried"
       ? "daughter of"
       : "wife of"
-  } ${
-    certificateData.gender === "female" &&
-    certificateData.maritialStatus === "married"
+    } ${certificateData.gender === "female" &&
+      certificateData.maritialStatus === "married"
       ? certificateData.spouseName
       : certificateData.fatherName
-  } residing at ${certificateData.villageName} Village, ${
-    certificateData.postOffice
-  } Post Office, Hili Police Station of Dakshin Dinajpur District, West Bengal State, expired on ${
-    certificateData.dateOfDeath ? formatDate(certificateData.dateOfDeath) : ""
-  }, leaving behind the following persons as his/her legal heirs`;
+    } residing at ${certificateData.villageName} Village, ${certificateData.postOffice
+    } Post Office, Hili Police Station of Dakshin Dinajpur District, West Bengal State, expired on ${certificateData.dateOfDeath ? formatDate(certificateData.dateOfDeath) : ""
+    }, leaving behind the following persons as his/her legal heirs`;
   return (
     <Card className="w-full max-w-4xl mx-auto">
       <CardHeader>
@@ -62,7 +58,7 @@ const LegalHeirCertificate = (certificateData: WarishApplicationProps) => {
           Legal Heir Certificate
         </CardTitle>
         <CardDescription className="text-center">
-          No 3 Dhalpara Gram Panchayat
+          No 4 Kushmandi Gram Panchayat
           <br />
           Hili Development Block, Dakshin Dinajpur
         </CardDescription>

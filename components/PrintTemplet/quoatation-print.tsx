@@ -25,54 +25,52 @@ export const QuoatationPrint = ({
     try {
       const introText =
         quotation.quotationType === "SALE"
-          ? "No 3 Dhalpara Gram Panchayat invites sealed quotations from interested buyers for the sale of the following items:"
-          : `No 3 Dhalpara Gram Panchayat invites sealed quotations from eligible ${
-              quotation.quotationType === "WORK" ? "contractors" : "suppliers"
-            } for the ${
-              quotation.quotationType === "WORK"
-                ? "execution of work"
-                : "supply of materials"
-            } as detailed below:`;
+          ? "No 4 Kushmandi Gram Panchayat invites sealed quotations from interested buyers for the sale of the following items:"
+          : `No 4 Kushmandi Gram Panchayat invites sealed quotations from eligible ${quotation.quotationType === "WORK" ? "contractors" : "suppliers"
+          } for the ${quotation.quotationType === "WORK"
+            ? "execution of work"
+            : "supply of materials"
+          } as detailed below:`;
 
       const nitDateText = quotation.nitDate
         ? (() => {
-            try {
-              return formatDate(
-                new Date(quotation.nitDate as unknown as string)
-              );
-            } catch {
-              return String(quotation.nitDate);
-            }
-          })()
+          try {
+            return formatDate(
+              new Date(quotation.nitDate as unknown as string)
+            );
+          } catch {
+            return String(quotation.nitDate);
+          }
+        })()
         : "";
 
       const submissionDateText = quotation.submissionDate
         ? (() => {
-            try {
-              return formatDate(
-                new Date(quotation.submissionDate as unknown as string)
-              );
-            } catch {
-              return String(quotation.submissionDate);
-            }
-          })()
+          try {
+            return formatDate(
+              new Date(quotation.submissionDate as unknown as string)
+            );
+          } catch {
+            return String(quotation.submissionDate);
+          }
+        })()
         : "";
 
       const openingDateText = quotation.openingDate
         ? (() => {
-            try {
-              return formatDate(
-                new Date(quotation.openingDate as unknown as string)
-              );
-            } catch {
-              return String(quotation.openingDate);
-            }
-          })()
+          try {
+            return formatDate(
+              new Date(quotation.openingDate as unknown as string)
+            );
+          } catch {
+            return String(quotation.openingDate);
+          }
+        })()
         : "";
 
       const estimatedAmountText =
         quotation.estimatedAmount !== undefined &&
-        quotation.estimatedAmount !== null
+          quotation.estimatedAmount !== null
           ? `${Number(quotation.estimatedAmount).toLocaleString("en-IN")}`
           : "";
 
@@ -84,8 +82,8 @@ export const QuoatationPrint = ({
             quotation.quotationType === "WORK"
               ? "NOTICE INVITING QUOTATION FOR WORK"
               : quotation.quotationType === "SUPPLY"
-              ? "NOTICE INVITING QUOTATION FOR SUPPLY"
-              : "NOTICE INVITING QUOTATION FOR SALE OF ITEMS",
+                ? "NOTICE INVITING QUOTATION FOR SUPPLY"
+                : "NOTICE INVITING QUOTATION FOR SALE OF ITEMS",
           field9: String(introText),
           field6: `Memo No ${String(quotation.nitNo ?? "")}/${gpcode}/2025`,
           field7: `Date ${nitDateText}`,
@@ -94,23 +92,21 @@ export const QuoatationPrint = ({
               quotation.quotationType === "WORK"
                 ? "Name of Work"
                 : quotation.quotationType === "SUPPLY"
-                ? "Name of Material/Item"
-                : "Name of Item for Sale",
+                  ? "Name of Material/Item"
+                  : "Name of Item for Sale",
               String(quotation.workName ?? ""),
             ],
             ["Estimated Amount", estimatedAmountText],
             [
               "Last Date & Time for Submission",
-              `${submissionDateText}${
-                quotation.submissionTime
-                  ? ` at ${quotation.submissionTime} hrs`
-                  : ""
+              `${submissionDateText}${quotation.submissionTime
+                ? ` at ${quotation.submissionTime} hrs`
+                : ""
               }`,
             ],
             [
               "Date & Time of Opening",
-              `${openingDateText}${
-                quotation.openingTime ? ` at ${quotation.openingTime} hrs` : ""
+              `${openingDateText}${quotation.openingTime ? ` at ${quotation.openingTime} hrs` : ""
               }`,
             ],
           ],
@@ -128,8 +124,8 @@ export const QuoatationPrint = ({
               quotation.quotationType === "WORK"
                 ? "3. Work should be completed within the stipulated time period."
                 : quotation.quotationType === "SUPPLY"
-                ? "3. Supply should be made within the specified delivery period."
-                : "3. Items are sold on 'as-is-where-is' basis without any warranty.",
+                  ? "3. Supply should be made within the specified delivery period."
+                  : "3. Items are sold on 'as-is-where-is' basis without any warranty.",
             ],
             [
               "4. The Gram Panchayat reserves the right to accept or reject any quotation without assigning any reason.",
@@ -137,10 +133,10 @@ export const QuoatationPrint = ({
             ["5. Conditional quotations will not be accepted."],
             ...(quotation.quotationType === "SALE"
               ? [
-                  [
-                    "Interested buyers can inspect the items during office hours before submitting quotations.",
-                  ],
-                ]
+                [
+                  "Interested buyers can inspect the items during office hours before submitting quotations.",
+                ],
+              ]
               : []),
           ],
         },

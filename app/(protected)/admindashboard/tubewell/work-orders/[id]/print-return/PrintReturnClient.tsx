@@ -16,7 +16,7 @@ export function PrintReturnClient({
   gpProfile,
   returnedItems,
 }: PrintReturnClientProps) {
-  const returnDate = returnedItems.length > 0 
+  const returnDate = returnedItems.length > 0
     ? format(new Date(returnedItems[0].createdAt), "dd.MM.yyyy")
     : format(new Date(), "dd.MM.yyyy");
 
@@ -51,7 +51,7 @@ export function PrintReturnClient({
           {/* Header */}
           <div className="text-center border-b-4 border-orange-900 pb-4 mb-8">
             <h1 className="text-3xl font-extrabold text-orange-900 tracking-tight">
-              {gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat"}
+              {gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat"}
             </h1>
             <p className="text-sm font-semibold mt-1 text-slate-700">
               {gpProfile?.gpaddress ||
@@ -155,12 +155,12 @@ export function PrintReturnClient({
               <p className="font-medium mt-1 text-slate-600">Gram Panchayat Official</p>
             </div>
           </div>
-          
+
           <div className="mt-16 text-center">
-             <p className="border-t-2 border-black pt-2 font-bold inline-block px-12">
-                Pradhan
-              </p>
-              <p className="font-bold">{gpProfile?.gpname}</p>
+            <p className="border-t-2 border-black pt-2 font-bold inline-block px-12">
+              Pradhan
+            </p>
+            <p className="font-bold">{gpProfile?.gpname}</p>
           </div>
         </div>
       </div>

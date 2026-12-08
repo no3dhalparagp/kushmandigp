@@ -45,31 +45,31 @@ export function PondDialog({ initialData, disabled }: PondDialogProps) {
     resolver: zodResolver(PondSchema),
     defaultValues: initialData
       ? {
-          name: initialData.name,
-          mouzaName: initialData.mouzaName || "",
-          jlNo: initialData.jlNo || "",
-          plotNo: initialData.plotNo || "",
-          area: initialData.area || "",
-          pondType: initialData.pondType || "LEASEABLE",
-          publicYearlyAmount: initialData.publicYearlyAmount ?? undefined,
-          resolutionNo: initialData.resolutionNo || "",
-          resolutionDate: initialData.resolutionDate
-            ? new Date(initialData.resolutionDate)
-            : undefined,
-          status: initialData.status || "AVAILABLE",
-        }
+        name: initialData.name,
+        mouzaName: initialData.mouzaName || "",
+        jlNo: initialData.jlNo || "",
+        plotNo: initialData.plotNo || "",
+        area: initialData.area || "",
+        pondType: initialData.pondType || "LEASEABLE",
+        publicYearlyAmount: initialData.publicYearlyAmount ?? undefined,
+        resolutionNo: initialData.resolutionNo || "",
+        resolutionDate: initialData.resolutionDate
+          ? new Date(initialData.resolutionDate)
+          : undefined,
+        status: initialData.status || "AVAILABLE",
+      }
       : {
-          name: "",
-          mouzaName: "",
-          jlNo: "",
-          plotNo: "",
-          area: "",
-          pondType: "LEASEABLE",
-          publicYearlyAmount: undefined,
-          resolutionNo: "",
-          resolutionDate: undefined,
-          status: "AVAILABLE",
-        },
+        name: "",
+        mouzaName: "",
+        jlNo: "",
+        plotNo: "",
+        area: "",
+        pondType: "LEASEABLE",
+        publicYearlyAmount: undefined,
+        resolutionNo: "",
+        resolutionDate: undefined,
+        status: "AVAILABLE",
+      },
   });
 
   const watchedArea = form.watch("area");
@@ -122,8 +122,8 @@ export function PondDialog({ initialData, disabled }: PondDialogProps) {
               {initialData ? "Edit Pond Details" : "Register New Pond"}
             </DialogTitle>
             <DialogDescription className="text-base pt-2">
-              {initialData 
-                ? "Update the details for this pond record." 
+              {initialData
+                ? "Update the details for this pond record."
                 : "Enter the details to register a new pond into the inventory."}
             </DialogDescription>
           </DialogHeader>
@@ -131,124 +131,124 @@ export function PondDialog({ initialData, disabled }: PondDialogProps) {
 
         <div className="px-6 pb-6 pt-2">
           <Form {...form}>
-          <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
-            <FormField
-              control={form.control}
-              name="name"
-              render={({ field }) => (
-                <FormItem>
-                  <FormLabel>Pond Name</FormLabel>
-                  <FormControl>
-                    <Input placeholder="e.g. Shanti Sagar" {...field} />
-                  </FormControl>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
-
-            <div className="space-y-3 rounded-lg border border-border/50 bg-muted/20 p-4">
-              <p className="text-sm font-medium">Location of the Pond</p>
-              
+            <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
               <FormField
                 control={form.control}
-                name="mouzaName"
+                name="name"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Mouza Name</FormLabel>
+                    <FormLabel>Pond Name</FormLabel>
                     <FormControl>
-                      <Input placeholder="e.g. Dhalpara" {...field} />
+                      <Input placeholder="e.g. Shanti Sagar" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
                 )}
               />
+
+              <div className="space-y-3 rounded-lg border border-border/50 bg-muted/20 p-4">
+                <p className="text-sm font-medium">Location of the Pond</p>
+
+                <FormField
+                  control={form.control}
+                  name="mouzaName"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Mouza Name</FormLabel>
+                      <FormControl>
+                        <Input placeholder="e.g. Kushmandi" {...field} />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+
+                <div className="grid grid-cols-2 gap-5">
+                  <FormField
+                    control={form.control}
+                    name="jlNo"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>JL No</FormLabel>
+                        <FormControl>
+                          <Input placeholder="e.g. 45" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={form.control}
+                    name="plotNo"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Plot No</FormLabel>
+                        <FormControl>
+                          <Input placeholder="e.g. 1234" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                </div>
+              </div>
 
               <div className="grid grid-cols-2 gap-5">
                 <FormField
                   control={form.control}
-                  name="jlNo"
+                  name="area"
                   render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>JL No</FormLabel>
+                    <FormItem className="col-span-2">
+                      <FormLabel>Pond Area (Decimal / Satak)</FormLabel>
                       <FormControl>
-                        <Input placeholder="e.g. 45" {...field} />
+                        <Input placeholder="e.g. 150" {...field} className="bg-muted/50 focus-visible:bg-transparent" />
                       </FormControl>
+                      {areaInAcre && (
+                        <p className="text-xs font-medium text-blue-700">
+                          Total land area: {areaInAcre}
+                        </p>
+                      )}
                       <FormMessage />
                     </FormItem>
                   )}
                 />
 
-                <FormField
-                  control={form.control}
-                  name="plotNo"
-                  render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>Plot No</FormLabel>
-                      <FormControl>
-                        <Input placeholder="e.g. 1234" {...field} />
-                      </FormControl>
-                      <FormMessage />
-                    </FormItem>
+                <div className="col-span-2">
+                  <PondTypeFields
+                    form={form}
+                    isPending={isPending}
+                    isLeased={initialData?.status === "LEASED" || (initialData?.leases && initialData.leases.length > 0)}
+                  />
+                </div>
+              </div>
+
+              <DialogFooter className="pt-6 border-t mt-4">
+                <Button
+                  type="button"
+                  variant="ghost"
+                  onClick={() => setOpen(false)}
+                  disabled={isPending}
+                >
+                  Cancel
+                </Button>
+                <Button
+                  type="submit"
+                  disabled={isPending}
+                  className="bg-blue-600 hover:bg-blue-700 text-white min-w-[120px]"
+                >
+                  {isPending ? (
+                    <>
+                      <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                      Saving...
+                    </>
+                  ) : (
+                    initialData ? "Save Changes" : "Register Pond"
                   )}
-                />
-              </div>
-            </div>
-
-            <div className="grid grid-cols-2 gap-5">
-              <FormField
-                control={form.control}
-                name="area"
-                render={({ field }) => (
-                  <FormItem className="col-span-2">
-                    <FormLabel>Pond Area (Decimal / Satak)</FormLabel>
-                    <FormControl>
-                      <Input placeholder="e.g. 150" {...field} className="bg-muted/50 focus-visible:bg-transparent" />
-                    </FormControl>
-                    {areaInAcre && (
-                      <p className="text-xs font-medium text-blue-700">
-                        Total land area: {areaInAcre}
-                      </p>
-                    )}
-                    <FormMessage />
-                  </FormItem>
-                )}
-              />
-
-              <div className="col-span-2">
-                <PondTypeFields
-                  form={form}
-                  isPending={isPending}
-                  isLeased={initialData?.status === "LEASED" || (initialData?.leases && initialData.leases.length > 0)}
-                />
-              </div>
-            </div>
-
-            <DialogFooter className="pt-6 border-t mt-4">
-              <Button
-                type="button"
-                variant="ghost"
-                onClick={() => setOpen(false)}
-                disabled={isPending}
-              >
-                Cancel
-              </Button>
-              <Button 
-                type="submit" 
-                disabled={isPending}
-                className="bg-blue-600 hover:bg-blue-700 text-white min-w-[120px]"
-              >
-                {isPending ? (
-                  <>
-                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                    Saving...
-                  </>
-                ) : (
-                  initialData ? "Save Changes" : "Register Pond"
-                )}
-              </Button>
-            </DialogFooter>
-          </form>
-        </Form>
+                </Button>
+              </DialogFooter>
+            </form>
+          </Form>
         </div>
       </DialogContent>
     </Dialog>

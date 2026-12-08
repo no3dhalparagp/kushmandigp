@@ -59,7 +59,7 @@ export const TubewelBill = ({ bill, gpProfile }: Props) => {
       const drawHeader = (doc: jsPDF, pageNum: number, totalPages: number) => {
         doc.setFontSize(18);
         doc.setFont("helvetica", "bold");
-        const title = `No ${gpProfile?.gpcode || "3"} ${gpProfile?.gpname || "Dhalpara Gram Panchayat"}`;
+        const title = `No ${gpProfile?.gpcode || "3"} ${gpProfile?.gpname || "Kushmandi Gram Panchayat"}`;
         doc.text(title, pageWidth / 2, 15, { align: "center" });
         doc.setLineWidth(0.4);
         doc.line((pageWidth - doc.getTextWidth(title)) / 2, 16.5, (pageWidth + doc.getTextWidth(title)) / 2, 16.5);
@@ -113,19 +113,19 @@ export const TubewelBill = ({ bill, gpProfile }: Props) => {
 
         drawSig(
           "Prodhan",
-          gpProfile?.gpname || "No. 3 Dhalpara G.P.",
+          gpProfile?.gpname || "No. 3 Kushmandi G.P.",
           `${gpProfile?.blockname || "Hili Block"}, D/Dinajpur`,
           margin + colWidth / 2
         );
         drawSig(
           "Executive Assistant",
-          gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat",
+          gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat",
           "P.O.- Trimohini, Dakshin Dinajpur",
           margin + colWidth * 1.5
         );
         drawSig(
           "Nirman Sahayak",
-          gpProfile?.gpname || "No. 3 Dhalpara Gram Panchayat",
+          gpProfile?.gpname || "No. 3 Kushmandi Gram Panchayat",
           "Trimohini, D/Dinajpur",
           margin + colWidth * 2.5
         );

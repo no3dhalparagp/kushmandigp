@@ -159,7 +159,7 @@ export default function WorksTabs({
       doc.setFontSize(16);
       doc.setTextColor(40);
       doc.setFont("helvetica", "bold");
-      doc.text("DHALPARA GRAM PANCHAYAT", pageWidth / 2, 15, {
+      doc.text("Kushmandi GRAM PANCHAYAT", pageWidth / 2, 15, {
         align: "center",
       });
 
@@ -388,9 +388,9 @@ export default function WorksTabs({
           <TabsTrigger value="paid" className="data-[state=active]:bg-orange-500 data-[state=active]:text-white rounded-lg px-6 py-2 transition-all font-medium">Paid</TabsTrigger>
         </TabsList>
 
-        <Button 
-          onClick={generatePDF} 
-          size="sm" 
+        <Button
+          onClick={generatePDF}
+          size="sm"
           className="bg-orange-600 hover:bg-orange-700 text-white shadow-md hover:shadow-lg transition-all rounded-lg px-4"
         >
           <Download className="mr-2 h-4 w-4" />

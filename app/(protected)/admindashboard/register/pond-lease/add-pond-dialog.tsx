@@ -106,7 +106,7 @@ export function AddPondDialog() {
 
             <div className="space-y-3 rounded-lg border border-border/50 bg-muted/20 p-4">
               <p className="text-sm font-medium">Location of the Pond</p>
-              
+
               <FormField
                 control={form.control}
                 name="mouzaName"
@@ -114,7 +114,7 @@ export function AddPondDialog() {
                   <FormItem>
                     <FormLabel>Mouza Name</FormLabel>
                     <FormControl>
-                      <Input placeholder="e.g. Dhalpara" {...field} />
+                      <Input placeholder="e.g. Kushmandi" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>

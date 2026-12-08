@@ -380,7 +380,7 @@ export const PanchayatMembers = [
     TermYear: "2022-2027",
     Status: "Active",
     Designation: "NSUSK-Sanchalak",
-    SansadName: "Dhalpara",
+    SansadName: "Kushmandi",
     Gender: "Female",
   },
   {
@@ -569,7 +569,7 @@ export const villageData2 = [
     noOfHouseholds: 130,
   },
   {
-    villageName: "Dhalpara",
+    villageName: "Kushmandi",
     totalVoters: { male: 280, female: 320 },
     totalPopulation: { male: 600, female: 700 },
     memberName: "PAMPA SARKAR",
@@ -646,7 +646,7 @@ export const villagenameOption = [
   { value: "Srikrishnapur", label: "Srikrishnapur", jlNo: "13" },
   { value: "Purbba Gobindapur", label: "Purbba Gobindapur", jlNo: "14" },
   { value: "Purba Kalikapur", label: "Purba Kalikapur", jlNo: "15" },
-  { value: "Dhalpara", label: "Dhalpara", jlNo: "33" },
+  { value: "Kushmandi", label: "Kushmandi", jlNo: "33" },
   { value: "Purbba Thakurpur", label: "Purbba Thakurpur", jlNo: "34" },
   { value: "Kismat Dapt", label: "Kismat Dapt", jlNo: "35" },
   { value: "Chakdapat", label: "Chakdapat", jlNo: "36" },
@@ -1538,10 +1538,10 @@ export const femaleRelationships = [
   { value: "GreatNiece", label: "Great-Niece" },
 ];
 
-export const PANCHAYAT_NAME = "Dhalpara Gram Panchayat";
+export const PANCHAYAT_NAME = "Kushmandi Gram Panchayat";
 
 export const HISTORY = `
-Dhalpara Gram Panchayat was established in 1952 as part of India's democratic decentralization process. 
+Kushmandi Gram Panchayat was established in 1952 as part of India's democratic decentralization process. 
 Located in the heart of rural West Bengal, it has played a crucial role in local governance and community development for over seven decades.
 `;
 
@@ -1603,7 +1603,7 @@ export const HISTORY_TIMELINE = [
     year: 1952,
     title: "Establishment",
     description:
-      "Dhalpara Gram Panchayat was officially established as part of India's democratic decentralization process.",
+      "Kushmandi Gram Panchayat was officially established as part of India's democratic decentralization process.",
   },
   {
     year: 1975,
@@ -1642,37 +1642,37 @@ export const TEAM = [
     name: "Amit Roy",
     position: "Pradhan (President)",
     bio: "With over 15 years of experience in local governance, Amit Roy leads our panchayat with dedication and vision.",
-    email: "amit.roy@dhalparapanchayat.gov.in",
+    email: "amit.roy@Kushmandipanchayat.gov.in",
   },
   {
     name: "Priya Sharma",
     position: "Upa-Pradhan (Vice-President)",
     bio: "Priya Sharma brings her expertise in community development and women's empowerment to her role as Vice-President.",
-    email: "priya.sharma@dhalparapanchayat.gov.in",
+    email: "priya.sharma@Kushmandipanchayat.gov.in",
   },
   {
     name: "Rajesh Mondal",
     position: "Sanchalak, Education Committee",
     bio: "As a former teacher, Rajesh Mondal is passionate about improving educational standards in our panchayat.",
-    email: "rajesh.mondal@dhalparapanchayat.gov.in",
+    email: "rajesh.mondal@Kushmandipanchayat.gov.in",
   },
   {
     name: "Sunita Das",
     position: "Sanchalak, Health Committee",
     bio: "Sunita Das, with her background in public health, leads initiatives to improve healthcare access for all residents.",
-    email: "sunita.das@dhalparapanchayat.gov.in",
+    email: "sunita.das@Kushmandipanchayat.gov.in",
   },
   {
     name: "Kamal Ghosh",
     position: "Sanchalak, Agriculture Committee",
     bio: "Kamal Ghosh brings years of farming experience to his role, focusing on sustainable agricultural practices.",
-    email: "kamal.ghosh@dhalparapanchayat.gov.in",
+    email: "kamal.ghosh@Kushmandipanchayat.gov.in",
   },
 ];
 
 export const VISION_MISSION = {
   vision:
-    "To transform Dhalpara into a model village with sustainable development, preserving our cultural heritage while embracing modern advancements.",
+    "To transform Kushmandi into a model village with sustainable development, preserving our cultural heritage while embracing modern advancements.",
   mission:
     "Our mission is to ensure inclusive growth, provide quality education, improve healthcare facilities, promote sustainable agriculture, and empower all sections of our community.",
 };
@@ -1825,7 +1825,7 @@ export const RESOURCES_DATA = {
   ],
 };
 
-export const domain_url = "https://www.dhalparagp.in";
+export const domain_url = "https://www.Kushmandigp.in";
 
 export const villageData = [
   {
@@ -1965,7 +1965,7 @@ export const villageData = [
   },
   {
     jlNo: "33",
-    name: "Dhalpara",
+    name: "Kushmandi",
     households: 361,
     totalPopulation: 1438,
     malePopulation: 752,
@@ -2177,12 +2177,12 @@ export const villageData = [
 
 
 export const workorderforward = [
-  "The Executive Assistant, Dhalpara GP",
-  "The Nirman Sahayak, Dhalpara GP",
-  "The Secretary, Dhalpara GP",
-  "The Member, Concerned Sansad, Dhalpara GP",
-  "The Sanchalak, Shilpa-O- Parikathamo Upa Samity,Dhalpara GP",
-  "The Sanchalak, Siksha-O- Janasasthya Upa Samity,Dhalpara GP",
+  "The Executive Assistant, Kushmandi GP",
+  "The Nirman Sahayak, Kushmandi GP",
+  "The Secretary, Kushmandi GP",
+  "The Member, Concerned Sansad, Kushmandi GP",
+  "The Sanchalak, Shilpa-O- Parikathamo Upa Samity,Kushmandi GP",
+  "The Sanchalak, Siksha-O- Janasasthya Upa Samity,Kushmandi GP",
   "Office Notice Board",
 ];
 
@@ -2197,7 +2197,7 @@ export const supplytermand = [
 
   "2 sets of color photographs of materials supplied.",
 
-  "Authority Compliance: All decisions of No. 3 Dhalpara Gram Panchayat regarding the supply shall be final and binding.",
+  "Authority Compliance: All decisions of No. 3 Kushmandi Gram Panchayat regarding the supply shall be final and binding.",
 ];
 
 export * from "./pond-lease-terms";
@@ -2566,7 +2566,7 @@ export const LAND_CLASSIFICATIONS: LandClassification[] = [
 
   },
   {
-    code: "Madrasa", 
+    code: "Madrasa",
     name: "Madrasa",
     bn: "মাদ্রাসাহ",
     category: "Educational",

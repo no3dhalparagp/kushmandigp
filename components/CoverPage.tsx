@@ -6,7 +6,7 @@ export function CoverPage() {
     financialYear: "2023-2024",
     workName: "Construction of Rural Road",
     workCode: "GP/DDP/2024/5678",
-    gramPanchayat: "No. 3 Dhalpara Gram Panchayat",
+    gramPanchayat: "No. 3 Kushmandi Gram Panchayat",
     block: "Hili Block",
     district: "Dakshin Dinajpur",
     nitDetails: {
@@ -42,7 +42,7 @@ export function CoverPage() {
       {/* Header Section */}
       <div className="text-center mb-8">
         <h1 className="text-4xl font-bold text-orange-900 mb-2">
-          No. 3 Dhalpara Gram Panchayat
+          No. 3 Kushmandi Gram Panchayat
         </h1>
         <p className="text-lg text-gray-600">
           Trimohini, Hili Block, Dakshin Dinajpur

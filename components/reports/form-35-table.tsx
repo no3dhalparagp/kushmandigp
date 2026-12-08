@@ -31,13 +31,13 @@ export function Form35Table({
     // Find exact match or mapped name
     let found = budgets.find((b) => b.fundName === fundName);
     if (!found) {
-        // Try reverse lookup if full name is provided
-        const shortName = Object.keys(FUND_FULL_NAMES).find(k => FUND_FULL_NAMES[k] === fundName);
-        if (shortName) {
-            found = budgets.find((b) => b.fundName === shortName);
-        }
+      // Try reverse lookup if full name is provided
+      const shortName = Object.keys(FUND_FULL_NAMES).find(k => FUND_FULL_NAMES[k] === fundName);
+      if (shortName) {
+        found = budgets.find((b) => b.fundName === shortName);
+      }
     }
-    
+
     if (found && found[columnKey]) {
       return Number(found[columnKey]) || 0;
     }
@@ -52,9 +52,9 @@ export function Form35Table({
     <div className="w-full bg-white p-4 overflow-x-auto text-xs">
       {/* Header */}
       <div className="flex items-center justify-between mb-4 border-b pb-2">
-        <div className="bg-black text-white px-3 py-1 font-bold text-sm">FORM-35<br/><span className="text-[10px] font-normal">[See Rule 36(2)]</span></div>
+        <div className="bg-black text-white px-3 py-1 font-bold text-sm">FORM-35<br /><span className="text-[10px] font-normal">[See Rule 36(2)]</span></div>
         <div className="text-center font-bold text-base flex-1">
-          Budget Estimate on {title} Upa-Samity in {selectedYear} of No 3 Dhalpara GP Gram Panchayat
+          Budget Estimate on {title} Upa-Samity in {selectedYear} of No 4 Kushmandi GP Gram Panchayat
         </div>
       </div>
 
@@ -111,17 +111,17 @@ export function Form35Table({
                         {category.category}
                       </td>
                     </tr>
-                    
+
                     {/* Funds Loop */}
                     {category.funds.map((fundName) => {
                       // Own Fund is special, the category has "Own Fund" and other items.
                       // For OSR (Category B), only "Own Fund" row gets expenditure. Other rows are receipts only.
                       // Wait! In Form 35, the expected receipt/expenditure is shown for ALL rows if they have budget.
                       // So we just safely pull it from the DB.
-                      
+
                       const valCurrent = getBudget(currentBudgets, fundName, group.columnKey);
                       const valNext = getBudget(nextBudgets, fundName, group.columnKey);
-                      
+
                       groupCurrentTotal += valCurrent;
                       groupNextTotal += valNext;
 
