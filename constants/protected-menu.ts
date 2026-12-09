@@ -143,69 +143,69 @@ export const publicUserMenuItems: MenuItemProps[] = [
 // Extract reusable certificate management structure
 const certificateManagementItems = (baseUrl: string): MenuItemProps[] => [
   createMenuItem("Inheritance Certificate", ["admin"], undefined, FaRegFileAlt, COLORS.yellow, [
-    createMenuItem("Application Lifecycle", ["admin"], undefined, FaChevronDown, COLORS.teal, [
-      createMenuItem("New Application", ["admin"], `${baseUrl}/manage-warish/application`, FaChevronCircleRight, COLORS.teal),
+    // createMenuItem("Application Lifecycle", ["admin"], undefined, FaChevronDown, COLORS.teal, [
+    //   createMenuItem("New Application", ["admin"], `${baseUrl}/manage-warish/application`, FaChevronCircleRight, COLORS.teal),
 
-      createMenuItem("Document Upload", ["admin"], `${baseUrl}/manage-warish/pending-uploaddoc`, FaChevronCircleRight, COLORS.teal),
-      createMenuItem("Verification", ["admin"], `${baseUrl}/manage-warish/verify-document`, FaChevronCircleRight, COLORS.teal),
-    ]),
-    createMenuItem("Workflow", ["admin"], undefined, FaChevronDown, COLORS.blue, [
-      createMenuItem("Assign to Staff", ["admin"], `${baseUrl}/manage-warish/assign-staff`, FaChevronCircleRight, COLORS.blue),
-      createMenuItem("Public Assignments", ["admin"], `${baseUrl}/manage-warish/assign-citizen`, FaChevronCircleRight, COLORS.blue),
-      createMenuItem("Approval Process", ["admin"], `${baseUrl}/manage-warish/approve`, FaChevronCircleRight, COLORS.blue),
-    ]),
-    createMenuItem("Output", ["admin"], undefined, FaChevronDown, COLORS.green, [
-      createMenuItem("Certificate Printing", ["admin"], `${baseUrl}/manage-warish/print`, FaChevronCircleRight, COLORS.green),
-      createMenuItem("Generate Certificate", ["admin"], `${baseUrl}/manage-warish/generate`, FaChevronCircleRight, COLORS.green),
-      createMenuItem("Renewal Processing", ["admin"], `${baseUrl}/manage-warish/renew`, FaChevronCircleRight, COLORS.blue),
-    ]),
-    createMenuItem("Monitoring", ["admin"], undefined, FaChevronDown, COLORS.cyan, [
-      createMenuItem("Status Tracking", ["admin"], `${baseUrl}/manage-warish/status`, FaChevronCircleRight, COLORS.purple),
+    //   createMenuItem("Document Upload", ["admin"], `${baseUrl}/manage-warish/pending-uploaddoc`, FaChevronCircleRight, COLORS.teal),
+    //   createMenuItem("Verification", ["admin"], `${baseUrl}/manage-warish/verify-document`, FaChevronCircleRight, COLORS.teal),
+    // ]),
+    // createMenuItem("Workflow", ["admin"], undefined, FaChevronDown, COLORS.blue, [
+    //   createMenuItem("Assign to Staff", ["admin"], `${baseUrl}/manage-warish/assign-staff`, FaChevronCircleRight, COLORS.blue),
+    //   createMenuItem("Public Assignments", ["admin"], `${baseUrl}/manage-warish/assign-citizen`, FaChevronCircleRight, COLORS.blue),
+    //   createMenuItem("Approval Process", ["admin"], `${baseUrl}/manage-warish/approve`, FaChevronCircleRight, COLORS.blue),
+    // ]),
+    // createMenuItem("Output", ["admin"], undefined, FaChevronDown, COLORS.green, [
+    //   createMenuItem("Certificate Printing", ["admin"], `${baseUrl}/manage-warish/print`, FaChevronCircleRight, COLORS.green),
+    //   createMenuItem("Generate Certificate", ["admin"], `${baseUrl}/manage-warish/generate`, FaChevronCircleRight, COLORS.green),
+    //   createMenuItem("Renewal Processing", ["admin"], `${baseUrl}/manage-warish/renew`, FaChevronCircleRight, COLORS.blue),
+    // ]),
+    // createMenuItem("Monitoring", ["admin"], undefined, FaChevronDown, COLORS.cyan, [
+    //   createMenuItem("Status Tracking", ["admin"], `${baseUrl}/manage-warish/status`, FaChevronCircleRight, COLORS.purple),
 
-      createMenuItem("Correction Requests", ["admin"], `${baseUrl}/manage-warish/correction-requests`, FaChevronCircleRight, COLORS.red),
-    ]),
+    //   createMenuItem("Correction Requests", ["admin"], `${baseUrl}/manage-warish/correction-requests`, FaChevronCircleRight, COLORS.red),
+    // ]),
   ]),
   //Parmanent Residenrial and warish includ 
 
 
 
   createMenuItem("Land Conversion NOC", ["admin"], undefined, FaRegFileAlt, COLORS.green, [
-    createMenuItem("New Application", ["admin"], `${baseUrl}/manage-land-conversion/application`, FaChevronCircleRight, COLORS.green),
-    createMenuItem("Document Verification", ["admin"], `${baseUrl}/manage-land-conversion/verify`, FaChevronCircleRight, COLORS.teal),
-    createMenuItem("Site Inspection", ["admin"], `${baseUrl}/manage-land-conversion/inspection`, FaChevronCircleRight, COLORS.blue),
-    createMenuItem("Approval Workflow", ["admin"], `${baseUrl}/manage-land-conversion/approve`, FaChevronCircleRight, COLORS.purple),
-    createMenuItem("Make Correction", ["admin"], `${baseUrl}/manage-land-conversion/correction`, FaChevronCircleRight, COLORS.yellow),
-    createMenuItem("NOC Issuance", ["admin"], `${baseUrl}/manage-land-conversion/issue`, FaChevronCircleRight, COLORS.orange),
-    createMenuItem("Print Certificate", ["admin"], `${baseUrl}/manage-land-conversion/print`, FaChevronCircleRight, COLORS.cyan),
-    createMenuItem("Compliance Check", ["admin"], `${baseUrl}/manage-land-conversion/compliance`, FaChevronCircleRight, COLORS.red),
+    // createMenuItem("New Application", ["admin"], `${baseUrl}/manage-land-conversion/application`, FaChevronCircleRight, COLORS.green),
+    // createMenuItem("Document Verification", ["admin"], `${baseUrl}/manage-land-conversion/verify`, FaChevronCircleRight, COLORS.teal),
+    // createMenuItem("Site Inspection", ["admin"], `${baseUrl}/manage-land-conversion/inspection`, FaChevronCircleRight, COLORS.blue),
+    // createMenuItem("Approval Workflow", ["admin"], `${baseUrl}/manage-land-conversion/approve`, FaChevronCircleRight, COLORS.purple),
+    // createMenuItem("Make Correction", ["admin"], `${baseUrl}/manage-land-conversion/correction`, FaChevronCircleRight, COLORS.yellow),
+    // createMenuItem("NOC Issuance", ["admin"], `${baseUrl}/manage-land-conversion/issue`, FaChevronCircleRight, COLORS.orange),
+    // createMenuItem("Print Certificate", ["admin"], `${baseUrl}/manage-land-conversion/print`, FaChevronCircleRight, COLORS.cyan),
+    // createMenuItem("Compliance Check", ["admin"], `${baseUrl}/manage-land-conversion/compliance`, FaChevronCircleRight, COLORS.red),
   ]),
   createMenuItem("Samabyathi Application", ["admin"], undefined, FaRegFileAlt, COLORS.green, [
-    createMenuItem("Verify Applications", ["admin"], `${baseUrl}/manage-samabyathi/verify`, FaChevronCircleRight, COLORS.blue),
-    createMenuItem("All Applications", ["admin"], `${baseUrl}/manage-samabyathi/applications`, FaChevronCircleRight, COLORS.green),
-    createMenuItem("Allotment", ["admin"], `${baseUrl}/manage-samabyathi/allotment`, FaChevronCircleRight, COLORS.green),
-    createMenuItem("Muster Roll", ["admin"], `${baseUrl}/manage-samabyathi/muster-roll`, FaChevronCircleRight, COLORS.green),
+    // createMenuItem("Verify Applications", ["admin"], `${baseUrl}/manage-samabyathi/verify`, FaChevronCircleRight, COLORS.blue),
+    // createMenuItem("All Applications", ["admin"], `${baseUrl}/manage-samabyathi/applications`, FaChevronCircleRight, COLORS.green),
+    // createMenuItem("Allotment", ["admin"], `${baseUrl}/manage-samabyathi/allotment`, FaChevronCircleRight, COLORS.green),
+    // createMenuItem("Muster Roll", ["admin"], `${baseUrl}/manage-samabyathi/muster-roll`, FaChevronCircleRight, COLORS.green),
   ]),
 
 
 
   createMenuItem("Puja/Festival NOC", ["admin"], undefined, FaRegFileAlt, COLORS.orange, [
-    createMenuItem("Verify & Approve", ["admin"], `${baseUrl}/verify/puja-noc`, FaChevronCircleRight, COLORS.red),
-    createMenuItem("NOC Dashboard", ["admin"], `${baseUrl}/generate/puja-noc?tab=dashboard`, FaChevronCircleRight, COLORS.blue),
-    createMenuItem("Generate New NOC", ["admin"], `${baseUrl}/generate/puja-noc?tab=form`, FaChevronCircleRight, COLORS.green),
-    createMenuItem("Issued NOC Records", ["admin"], `${baseUrl}/generate/puja-noc?tab=history`, FaChevronCircleRight, COLORS.orange),
-    createMenuItem("Settings", ["admin"], `${baseUrl}/generate/puja-noc?tab=settings`, FaChevronCircleRight, COLORS.purple),
+    // createMenuItem("Verify & Approve", ["admin"], `${baseUrl}/verify/puja-noc`, FaChevronCircleRight, COLORS.red),
+    // createMenuItem("NOC Dashboard", ["admin"], `${baseUrl}/generate/puja-noc?tab=dashboard`, FaChevronCircleRight, COLORS.blue),
+    // createMenuItem("Generate New NOC", ["admin"], `${baseUrl}/generate/puja-noc?tab=form`, FaChevronCircleRight, COLORS.green),
+    // createMenuItem("Issued NOC Records", ["admin"], `${baseUrl}/generate/puja-noc?tab=history`, FaChevronCircleRight, COLORS.orange),
+    // createMenuItem("Settings", ["admin"], `${baseUrl}/generate/puja-noc?tab=settings`, FaChevronCircleRight, COLORS.purple),
   ]),
   createMenuItem("Birth Verification Report", ["admin"], `${baseUrl}/birth-verification`, FaRegFileAlt, COLORS.orange),
-  createMenuItem("Digital Birth & Death", ["admin"], undefined, FaRegFileAlt, COLORS.cyan, [
-    createMenuItem("Manage Applications", ["admin"], `${baseUrl}/manage-digital-certificate`, FaChevronCircleRight, COLORS.blue),
-    createMenuItem("New Application", ["admin"], `${baseUrl}/manage-digital-certificate/new`, FaChevronCircleRight, COLORS.green),
+  // createMenuItem("Digital Birth & Death", ["admin"], undefined, FaRegFileAlt, COLORS.cyan, [
+  //   createMenuItem("Manage Applications", ["admin"], `${baseUrl}/manage-digital-certificate`, FaChevronCircleRight, COLORS.blue),
+  //   createMenuItem("New Application", ["admin"], `${baseUrl}/manage-digital-certificate/new`, FaChevronCircleRight, COLORS.green),
   ]),
   createMenuItem("Burial & Cremation", ["admin"], undefined, FaRegFileAlt, COLORS.orange, [
-    createMenuItem("Dashboard & Records", ["admin"], `${baseUrl}/burial-cremation`, FaChevronCircleRight, COLORS.blue),
-    createMenuItem("Deceased Registration", ["admin"], `${baseUrl}/burial-cremation/register`, FaChevronCircleRight, COLORS.green),
-    createMenuItem("Samsan & Kabarsthan Master", ["admin"], `${baseUrl}/burial-cremation/places`, FaChevronCircleRight, COLORS.orange),
-    createMenuItem("Reports & Register", ["admin"], `${baseUrl}/burial-cremation/reports`, FaChevronCircleRight, COLORS.purple),
-    createMenuItem("Audit Logs", ["admin"], `${baseUrl}/burial-cremation/audit-logs`, FaChevronCircleRight, COLORS.red),
+    // createMenuItem("Dashboard & Records", ["admin"], `${baseUrl}/burial-cremation`, FaChevronCircleRight, COLORS.blue),
+    // createMenuItem("Deceased Registration", ["admin"], `${baseUrl}/burial-cremation/register`, FaChevronCircleRight, COLORS.green),
+    // createMenuItem("Samsan & Kabarsthan Master", ["admin"], `${baseUrl}/burial-cremation/places`, FaChevronCircleRight, COLORS.orange),
+    // createMenuItem("Reports & Register", ["admin"], `${baseUrl}/burial-cremation/reports`, FaChevronCircleRight, COLORS.purple),
+    // createMenuItem("Audit Logs", ["admin"], `${baseUrl}/burial-cremation/audit-logs`, FaChevronCircleRight, COLORS.red),
   ]),
 ];
 
@@ -394,18 +394,18 @@ export const adminMenuItems: MenuItemProps[] = [
     ]),
   ]),
 
-  //varios Enqury Report
+  // //varios Enqury Report
 
-  createMenuItem("Enquiry Report", ["admin"], undefined, FaRegListAlt, COLORS.green, [
-    createMenuItem("Permanent Residential", ["admin"], `${BASE_URLS.admin}/enquiry-report`, FaChevronCircleRight, COLORS.orange, [], true),
-    createMenuItem("Reprint Reports", ["admin"], `${BASE_URLS.admin}/enquiry-report/reprint`, FaChevronCircleRight, COLORS.blue),
-  ]),
+  // createMenuItem("Enquiry Report", ["admin"], undefined, FaRegListAlt, COLORS.green, [
+  //   createMenuItem("Permanent Residential", ["admin"], `${BASE_URLS.admin}/enquiry-report`, FaChevronCircleRight, COLORS.orange, [], true),
+  //   createMenuItem("Reprint Reports", ["admin"], `${BASE_URLS.admin}/enquiry-report/reprint`, FaChevronCircleRight, COLORS.blue),
+  // ]),
 
-  // Content Management
-  createMenuItem("Blog Management", ["admin"], undefined, MdAnnouncement, COLORS.orange, [
-    createMenuItem("View All Posts", ["admin"], `${BASE_URLS.admin}/manage-blog`, FaChevronCircleRight, COLORS.green),
-    createMenuItem("Add Blog Post", ["admin"], `${BASE_URLS.admin}/manage-blog/add`, FaChevronCircleRight, COLORS.blue),
-  ]),
+  // // Content Management
+  // createMenuItem("Blog Management", ["admin"], undefined, MdAnnouncement, COLORS.orange, [
+  //   createMenuItem("View All Posts", ["admin"], `${BASE_URLS.admin}/manage-blog`, FaChevronCircleRight, COLORS.green),
+  //   createMenuItem("Add Blog Post", ["admin"], `${BASE_URLS.admin}/manage-blog/add`, FaChevronCircleRight, COLORS.blue),
+  // ]),
 
   // Finance & Accounting
   createMenuItem("Finance", ["admin"], undefined, MdMoney, COLORS.indigo, [
@@ -442,63 +442,63 @@ export const adminMenuItems: MenuItemProps[] = [
     ]),
   ]),
 
-  // Pond Management System
-  createMenuItem("Pond Management", ["admin"], undefined, MdWater, COLORS.cyan, [
-    createMenuItem("Ponds Inventory", ["admin"], `${BASE_URLS.admin}/register/ponds`, FaChevronCircleRight, COLORS.blue),
-    createMenuItem("Lease & Revenue", ["admin"], undefined, FaChevronDown, COLORS.green, [
-      createMenuItem("Dashboard & Analytics", ["admin"], `${BASE_URLS.admin}/register/pond-lease?tab=dashboard`, FaChevronCircleRight, COLORS.teal),
-      createMenuItem("Lease Records", ["admin"], `${BASE_URLS.admin}/register/pond-lease?tab=records`, FaChevronCircleRight, COLORS.blue),
-      createMenuItem("Public Ponds", ["admin"], `${BASE_URLS.admin}/register/pond-lease?tab=public`, FaChevronCircleRight, COLORS.orange),
-    ]),
+  // // Pond Management System
+  // createMenuItem("Pond Management", ["admin"], undefined, MdWater, COLORS.cyan, [
+  //   createMenuItem("Ponds Inventory", ["admin"], `${BASE_URLS.admin}/register/ponds`, FaChevronCircleRight, COLORS.blue),
+  //   createMenuItem("Lease & Revenue", ["admin"], undefined, FaChevronDown, COLORS.green, [
+  //     createMenuItem("Dashboard & Analytics", ["admin"], `${BASE_URLS.admin}/register/pond-lease?tab=dashboard`, FaChevronCircleRight, COLORS.teal),
+  //     createMenuItem("Lease Records", ["admin"], `${BASE_URLS.admin}/register/pond-lease?tab=records`, FaChevronCircleRight, COLORS.blue),
+  //     createMenuItem("Public Ponds", ["admin"], `${BASE_URLS.admin}/register/pond-lease?tab=public`, FaChevronCircleRight, COLORS.orange),
+  //   ]),
   ]),
 
   // Tubewell Management
-  createMenuItem("Tubewell Management", ["admin"], undefined, MdBuild, COLORS.teal, [
-    createMenuItem("Tubewell Register", ["admin"], undefined, FaChevronDown, COLORS.blue, [
-      createMenuItem("All Tubewells", ["admin"], `${BASE_URLS.admin}/tubewell/register`, FaChevronCircleRight, COLORS.blue),
-      createMenuItem("Add New Tubewell", ["admin"], `${BASE_URLS.admin}/tubewell/register/add`, FaChevronCircleRight, COLORS.green),
-    ]),
-    createMenuItem("Field Survey", ["admin", "staff"], `${BASE_URLS.admin}/tubewell/survey`, FaChevronCircleRight, COLORS.cyan),
-    createMenuItem("Material Stock", ["admin"], `${BASE_URLS.admin}/tubewell/materials`, FaChevronCircleRight, COLORS.blue),
-    createMenuItem("Mistri Management", ["admin"], `${BASE_URLS.admin}/tubewell/mistri`, FaChevronCircleRight, COLORS.orange),
-    createMenuItem("Labor Rates", ["admin"], `${BASE_URLS.admin}/tubewell/labor-rate`, FaChevronCircleRight, COLORS.purple),
-    createMenuItem("Repair Requests", ["admin"], `${BASE_URLS.admin}/tubewell/requests`, FaChevronCircleRight, COLORS.red),
-    createMenuItem("Work Orders", ["admin"], `${BASE_URLS.admin}/tubewell/work-orders`, FaChevronCircleRight, COLORS.purple),
-    createMenuItem("Bills (Mustor)", ["admin"], `${BASE_URLS.admin}/tubewell/bills`, FaChevronCircleRight, COLORS.green),
-  ]),
+  // createMenuItem("Tubewell Management", ["admin"], undefined, MdBuild, COLORS.teal, [
+  //   createMenuItem("Tubewell Register", ["admin"], undefined, FaChevronDown, COLORS.blue, [
+  //     createMenuItem("All Tubewells", ["admin"], `${BASE_URLS.admin}/tubewell/register`, FaChevronCircleRight, COLORS.blue),
+  //     createMenuItem("Add New Tubewell", ["admin"], `${BASE_URLS.admin}/tubewell/register/add`, FaChevronCircleRight, COLORS.green),
+  //   ]),
+  //   createMenuItem("Field Survey", ["admin", "staff"], `${BASE_URLS.admin}/tubewell/survey`, FaChevronCircleRight, COLORS.cyan),
+  //   createMenuItem("Material Stock", ["admin"], `${BASE_URLS.admin}/tubewell/materials`, FaChevronCircleRight, COLORS.blue),
+  //   createMenuItem("Mistri Management", ["admin"], `${BASE_URLS.admin}/tubewell/mistri`, FaChevronCircleRight, COLORS.orange),
+  //   createMenuItem("Labor Rates", ["admin"], `${BASE_URLS.admin}/tubewell/labor-rate`, FaChevronCircleRight, COLORS.purple),
+  //   createMenuItem("Repair Requests", ["admin"], `${BASE_URLS.admin}/tubewell/requests`, FaChevronCircleRight, COLORS.red),
+  //   createMenuItem("Work Orders", ["admin"], `${BASE_URLS.admin}/tubewell/work-orders`, FaChevronCircleRight, COLORS.purple),
+  //   createMenuItem("Bills (Mustor)", ["admin"], `${BASE_URLS.admin}/tubewell/bills`, FaChevronCircleRight, COLORS.green),
+  // ]),
 
   // Street Light Register System
   createMenuItem("Street Light Register", ["admin"], undefined, MdLightbulb, COLORS.orange, [
-    createMenuItem("Dashboard", ["admin"], `${BASE_URLS.admin}/street-lights`, FaChevronCircleRight, COLORS.orange),
-    createMenuItem("Mouza Master", ["admin"], `${BASE_URLS.admin}/street-lights/mouza`, FaChevronCircleRight, COLORS.teal),
-    createMenuItem("Light Register", ["admin"], undefined, FaChevronDown, COLORS.blue, [
-      createMenuItem("All Lights", ["admin"], `${BASE_URLS.admin}/street-lights/register`, FaChevronCircleRight, COLORS.blue),
-      createMenuItem("Add New Light", ["admin"], `${BASE_URLS.admin}/street-lights/register/add`, FaChevronCircleRight, COLORS.green),
-    ]),
-    createMenuItem("Complaints & Repairs", ["admin"], `${BASE_URLS.admin}/street-lights/complaints`, FaChevronCircleRight, COLORS.red),
-    createMenuItem("Issue Work Orders", ["admin"], `${BASE_URLS.admin}/street-lights/work-orders`, FaChevronCircleRight, COLORS.orange),
-    createMenuItem("Map View", ["admin"], `${BASE_URLS.admin}/street-lights/map`, FaChevronCircleRight, COLORS.indigo),
-    createMenuItem("Reports", ["admin"], `${BASE_URLS.admin}/street-lights/reports`, FaChevronCircleRight, COLORS.purple),
-    createMenuItem("Field Survey", ["admin", "staff"], `${BASE_URLS.admin}/street-lights/survey`, FaChevronCircleRight, COLORS.cyan),
+    // createMenuItem("Dashboard", ["admin"], `${BASE_URLS.admin}/street-lights`, FaChevronCircleRight, COLORS.orange),
+    // createMenuItem("Mouza Master", ["admin"], `${BASE_URLS.admin}/street-lights/mouza`, FaChevronCircleRight, COLORS.teal),
+    // createMenuItem("Light Register", ["admin"], undefined, FaChevronDown, COLORS.blue, [
+    //   createMenuItem("All Lights", ["admin"], `${BASE_URLS.admin}/street-lights/register`, FaChevronCircleRight, COLORS.blue),
+    //   createMenuItem("Add New Light", ["admin"], `${BASE_URLS.admin}/street-lights/register/add`, FaChevronCircleRight, COLORS.green),
+    // ]),
+    // createMenuItem("Complaints & Repairs", ["admin"], `${BASE_URLS.admin}/street-lights/complaints`, FaChevronCircleRight, COLORS.red),
+    // createMenuItem("Issue Work Orders", ["admin"], `${BASE_URLS.admin}/street-lights/work-orders`, FaChevronCircleRight, COLORS.orange),
+    // createMenuItem("Map View", ["admin"], `${BASE_URLS.admin}/street-lights/map`, FaChevronCircleRight, COLORS.indigo),
+    // createMenuItem("Reports", ["admin"], `${BASE_URLS.admin}/street-lights/reports`, FaChevronCircleRight, COLORS.purple),
+    // createMenuItem("Field Survey", ["admin", "staff"], `${BASE_URLS.admin}/street-lights/survey`, FaChevronCircleRight, COLORS.cyan),
   ]),
 
   // Community Services
-  createMenuItem("Community Services", ["admin"], undefined, MdHolidayVillage, COLORS.cyan, [
-    createMenuItem("Village Management", ["admin"], undefined, MdHolidayVillage, COLORS.cyan, [
-      createMenuItem("Add Villages", ["admin"], `${BASE_URLS.admin}/manage-villages/add-village`, FaChevronCircleRight, COLORS.cyan),
-      createMenuItem("View Villages", ["admin"], `${BASE_URLS.admin}/manage-villages/view`, FaChevronCircleRight, COLORS.cyan),
-      createMenuItem("Village Population", ["admin"], `${BASE_URLS.admin}/manage-villages/population`, FaChevronCircleRight, COLORS.cyan),
-      createMenuItem("Village Education", ["admin"], `${BASE_URLS.admin}/manage-villages/education`, FaChevronCircleRight, COLORS.cyan),
-      createMenuItem("Village Infrastructure", ["admin"], `${BASE_URLS.admin}/manage-villages/infrastructure`, FaChevronCircleRight, COLORS.cyan),
-      createMenuItem("Village Health", ["admin"], `${BASE_URLS.admin}/manage-villages/health`, FaChevronCircleRight, COLORS.cyan),
-      createMenuItem("Village Agriculture", ["admin"], `${BASE_URLS.admin}/manage-villages/agriculture`, FaChevronCircleRight, COLORS.cyan),
-    ]),
-    createMenuItem("Water Tanker Management", ["admin"], undefined, FaTruck, COLORS.blue, [
-      createMenuItem("Service Fee Management", ["admin"], `${BASE_URLS.admin}/water-tanker/fees`, FaChevronCircleRight, COLORS.green),
-      createMenuItem("Tanker Scheduling", ["admin"], `${BASE_URLS.admin}/water-tanker/schedule`, FaChevronCircleRight, COLORS.yellow),
-      createMenuItem("Tanker Requests", ["admin"], `${BASE_URLS.admin}/water-tanker/requests`, FaChevronCircleRight, COLORS.red),
-      createMenuItem("Tanker Maintenance", ["admin"], `${BASE_URLS.admin}/water-tanker/availability`, FaChevronCircleRight, COLORS.purple),
-    ]),
+  // createMenuItem("Community Services", ["admin"], undefined, MdHolidayVillage, COLORS.cyan, [
+  //   createMenuItem("Village Management", ["admin"], undefined, MdHolidayVillage, COLORS.cyan, [
+  //     createMenuItem("Add Villages", ["admin"], `${BASE_URLS.admin}/manage-villages/add-village`, FaChevronCircleRight, COLORS.cyan),
+  //     createMenuItem("View Villages", ["admin"], `${BASE_URLS.admin}/manage-villages/view`, FaChevronCircleRight, COLORS.cyan),
+  //     createMenuItem("Village Population", ["admin"], `${BASE_URLS.admin}/manage-villages/population`, FaChevronCircleRight, COLORS.cyan),
+  //     createMenuItem("Village Education", ["admin"], `${BASE_URLS.admin}/manage-villages/education`, FaChevronCircleRight, COLORS.cyan),
+  //     createMenuItem("Village Infrastructure", ["admin"], `${BASE_URLS.admin}/manage-villages/infrastructure`, FaChevronCircleRight, COLORS.cyan),
+  //     createMenuItem("Village Health", ["admin"], `${BASE_URLS.admin}/manage-villages/health`, FaChevronCircleRight, COLORS.cyan),
+  //     createMenuItem("Village Agriculture", ["admin"], `${BASE_URLS.admin}/manage-villages/agriculture`, FaChevronCircleRight, COLORS.cyan),
+  //   ]),
+  //   createMenuItem("Water Tanker Management", ["admin"], undefined, FaTruck, COLORS.blue, [
+  //     createMenuItem("Service Fee Management", ["admin"], `${BASE_URLS.admin}/water-tanker/fees`, FaChevronCircleRight, COLORS.green),
+  //     createMenuItem("Tanker Scheduling", ["admin"], `${BASE_URLS.admin}/water-tanker/schedule`, FaChevronCircleRight, COLORS.yellow),
+  //     createMenuItem("Tanker Requests", ["admin"], `${BASE_URLS.admin}/water-tanker/requests`, FaChevronCircleRight, COLORS.red),
+  //     createMenuItem("Tanker Maintenance", ["admin"], `${BASE_URLS.admin}/water-tanker/availability`, FaChevronCircleRight, COLORS.purple),
+  //   ]),
   ]),
 
   // System & Administration
@@ -514,32 +514,32 @@ export const adminMenuItems: MenuItemProps[] = [
       ]),
       createMenuItem("Personnel Directory", ["admin", "superadmin"], `${BASE_URLS.admin}/viewmenberdetails`, FaChevronCircleRight, COLORS.purple),
     ]),
-    createMenuItem("Staff Attendance & Holidays", ["admin", "superadmin"], `${BASE_URLS.admin}/staff-attendance`, MdCalendarToday, COLORS.orange),
-    createMenuItem("System Configuration", ["admin", "superadmin"], undefined, FaChevronCircleRight, COLORS.red, [
-      createMenuItem("Services", ["admin", "superadmin"], undefined, FaChevronDown, COLORS.purple, [
-        createMenuItem("Email Services", ["admin", "superadmin"], `${BASE_URLS.admin}/master/utils/emails-service`, FaChevronCircleRight, COLORS.purple),
-        createMenuItem("Notifications", ["admin", "superadmin"], `${BASE_URLS.admin}/master/utils/notifications`, FaChevronCircleRight, COLORS.purple),
-      ]),
-      createMenuItem("Content", ["admin", "superadmin"], undefined, FaChevronDown, COLORS.teal, [
-        createMenuItem("System Messages", ["admin", "superadmin"], `${BASE_URLS.admin}/master/addimpsmessage`, FaChevronCircleRight, COLORS.green),
-        createMenuItem("Forms Repository", ["admin", "superadmin"], `${BASE_URLS.admin}/master/uploadform`, FaChevronCircleRight, COLORS.green),
-        createMenuItem("Gallery Management", ["admin", "superadmin"], `${BASE_URLS.admin}/manage-gallery`, MdImage, COLORS.purple),
-      ]),
-      createMenuItem("Work Item Catalog", ["admin", "superadmin"], `${BASE_URLS.admin}/master/addworkitems`, FaChevronCircleRight, COLORS.green),
-      createMenuItem("GP Profile Settings", ["admin", "superadmin"], `${BASE_URLS.admin}/settings/gp-profile`, FaChevronCircleRight, COLORS.blue),
-    ]),
-    createMenuItem("Monitoring", ["admin", "superadmin"], undefined, FaChevronCircleRight, COLORS.cyan, [
-      createMenuItem("Audit Logs", ["admin", "superadmin"], `${BASE_URLS.admin}/monitoring/audit-logs`, FaChevronCircleRight, COLORS.gray),
-      createMenuItem("System Health", ["admin", "superadmin"], `${BASE_URLS.admin}/monitoring/health`, FaChevronCircleRight, COLORS.green),
-    ]),
-    createMenuItem("Integrations", ["admin", "superadmin"], undefined, MdImportantDevices, COLORS.indigo, [
-      createMenuItem("Payment Gateways", ["admin", "superadmin"], `${BASE_URLS.admin}/integrations/payments`, FaChevronCircleRight, COLORS.green),
-      createMenuItem("API Management", ["admin", "superadmin"], `${BASE_URLS.admin}/integrations/api`, FaChevronCircleRight, COLORS.red),
-    ]),
-    createMenuItem("Notice Management", ["admin"], undefined, MdAnnouncement, COLORS.indigo, [
-      createMenuItem("Create Notice", ["admin"], `${BASE_URLS.admin}/notice/add`, FaChevronCircleRight, COLORS.cyan),
-      createMenuItem("View Notices", ["admin"], `${BASE_URLS.admin}/notice/view`, FaChevronCircleRight, COLORS.cyan),
-    ]),
+    // createMenuItem("Staff Attendance & Holidays", ["admin", "superadmin"], `${BASE_URLS.admin}/staff-attendance`, MdCalendarToday, COLORS.orange),
+    // createMenuItem("System Configuration", ["admin", "superadmin"], undefined, FaChevronCircleRight, COLORS.red, [
+    //   createMenuItem("Services", ["admin", "superadmin"], undefined, FaChevronDown, COLORS.purple, [
+    //     createMenuItem("Email Services", ["admin", "superadmin"], `${BASE_URLS.admin}/master/utils/emails-service`, FaChevronCircleRight, COLORS.purple),
+    //     createMenuItem("Notifications", ["admin", "superadmin"], `${BASE_URLS.admin}/master/utils/notifications`, FaChevronCircleRight, COLORS.purple),
+    //   ]),
+    //   createMenuItem("Content", ["admin", "superadmin"], undefined, FaChevronDown, COLORS.teal, [
+    //     createMenuItem("System Messages", ["admin", "superadmin"], `${BASE_URLS.admin}/master/addimpsmessage`, FaChevronCircleRight, COLORS.green),
+    //     createMenuItem("Forms Repository", ["admin", "superadmin"], `${BASE_URLS.admin}/master/uploadform`, FaChevronCircleRight, COLORS.green),
+    //     createMenuItem("Gallery Management", ["admin", "superadmin"], `${BASE_URLS.admin}/manage-gallery`, MdImage, COLORS.purple),
+    //   ]),
+    //   createMenuItem("Work Item Catalog", ["admin", "superadmin"], `${BASE_URLS.admin}/master/addworkitems`, FaChevronCircleRight, COLORS.green),
+    //   createMenuItem("GP Profile Settings", ["admin", "superadmin"], `${BASE_URLS.admin}/settings/gp-profile`, FaChevronCircleRight, COLORS.blue),
+    // ]),
+    // createMenuItem("Monitoring", ["admin", "superadmin"], undefined, FaChevronCircleRight, COLORS.cyan, [
+    //   createMenuItem("Audit Logs", ["admin", "superadmin"], `${BASE_URLS.admin}/monitoring/audit-logs`, FaChevronCircleRight, COLORS.gray),
+    //   createMenuItem("System Health", ["admin", "superadmin"], `${BASE_URLS.admin}/monitoring/health`, FaChevronCircleRight, COLORS.green),
+    // ]),
+    // createMenuItem("Integrations", ["admin", "superadmin"], undefined, MdImportantDevices, COLORS.indigo, [
+    //   createMenuItem("Payment Gateways", ["admin", "superadmin"], `${BASE_URLS.admin}/integrations/payments`, FaChevronCircleRight, COLORS.green),
+    //   createMenuItem("API Management", ["admin", "superadmin"], `${BASE_URLS.admin}/integrations/api`, FaChevronCircleRight, COLORS.red),
+    // ]),
+    // createMenuItem("Notice Management", ["admin"], undefined, MdAnnouncement, COLORS.indigo, [
+    //   createMenuItem("Create Notice", ["admin"], `${BASE_URLS.admin}/notice/add`, FaChevronCircleRight, COLORS.cyan),
+    //   createMenuItem("View Notices", ["admin"], `${BASE_URLS.admin}/notice/view`, FaChevronCircleRight, COLORS.cyan),
+    // ]),
   ]),
 ];
 
